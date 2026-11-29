@@ -1,0 +1,378 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>X 时间线摘要 11月29日晚间</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@700;900&display=swap">
+<style>
+:root{--bg:#fff;--ink:#000;--muted:#5c5c57;--soft:#efefe9;--hl:#FFE500;--focus:#000}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--ink:#ededE6;--muted:#a3a39b;--soft:#1f1f1c;--focus:#FFE500}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(1.1rem,4vw,2.5rem)}
+h1,h2,p,ul,ol{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+h1,h2,.rt,.pt{font-family:"Noto Sans SC","PingFang SC",sans-serif;font-weight:900;text-wrap:balance}
+
+.hero{background:var(--hl);color:#000;padding:clamp(1.6rem,4vw,3rem) 0 clamp(1.4rem,3vw,2.2rem)}
+.hero h1{font-size:clamp(2.1rem,5.4vw,3.7rem);line-height:1.1;letter-spacing:-.01em}
+.hero .sum{margin:.7rem 0 clamp(1.4rem,3vw,2.4rem);font-size:1rem;max-width:34em}
+.chart{margin:0 -.9rem}
+.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) 3.6rem;gap:0 1.6rem;align-items:end;padding:.6rem .9rem;border-radius:6px}
+.rt{font-weight:700;font-size:1.1rem;line-height:1.4;text-decoration:none;align-self:center}
+.strip{position:relative;height:40px;border-bottom:2px solid currentColor}
+.tk{position:absolute;bottom:0;width:3px;margin-left:-1.5px;background:currentColor;opacity:.34;border-radius:1.5px 1.5px 0 0}
+.tk.c{opacity:1}
+.tk:hover{opacity:1;width:7px;margin-left:-3.5px}
+.n{text-align:right;font-weight:700;font-size:.95rem;white-space:nowrap;align-self:end;line-height:1.2}
+.row:hover,.row:focus-within{background:#000;color:var(--hl)}
+.axis{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) 3.6rem;gap:0 1.6rem;padding:.35rem 0 0;font-size:.8rem}
+.axis div{position:relative;height:1.5em;grid-column:2}
+.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.axis span:first-child{transform:none}
+.axis span:last-child{transform:translateX(-100%)}
+.legend{margin-top:1.1rem;font-size:.86rem;max-width:44em}
+
+.topic{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:1.5rem 3.4rem;padding:2.8rem 0 3rem;border-top:2px solid var(--ink);scroll-margin-top:.5rem}
+.topic:first-child{border-top:0}
+.topic.solo{grid-template-columns:minmax(0,44rem)}
+.topic h2{font-size:1.6rem;line-height:1.32;letter-spacing:-.005em}
+.topic.lead h2{font-size:clamp(1.75rem,3.2vw,2.3rem);line-height:1.25}
+.topic .stat{color:var(--muted);font-size:.9rem;margin:.55rem 0 .9rem}
+.topic.lead .body{font-size:1.1rem;line-height:1.85}
+
+.lead{font-size:1.06rem}
+.tag{display:inline-block;vertical-align:.35em;margin-left:.6rem;padding:.05rem .55rem;border-radius:999px;background:var(--hl);color:#000;font-size:.8rem;font-weight:700;letter-spacing:0;line-height:1.6}
+.ctag{display:inline-block;vertical-align:.1em;margin-left:.45rem;padding:0 .45rem;border-radius:999px;background:#000;color:#FFE500;font-size:.72rem;font-weight:700;line-height:1.6}
+.row:hover .ctag,.row:focus-within .ctag{background:#FFE500;color:#000}
+.prev{font-size:.88rem;color:var(--muted);margin:-.45rem 0 .9rem}
+.prev a{color:inherit;text-underline-offset:.2em}
+.ongoing{border-top:2px solid var(--ink);padding:2.4rem 0 1.4rem}
+.ongoing h2{font-size:1.6rem;margin-bottom:1.2rem}
+.ongoing li{padding:.9rem 0;border-bottom:1px solid #dcdcd5}
+.ongoing b{font-size:1.05rem}
+.ongoing p{font-size:.97rem;margin-top:.25rem}
+.ongoing .prev{margin:.35rem 0 0}
+.pts{margin:1.1rem 0 0;border-top:1px solid #dcdcd5}
+.pts div{display:grid;grid-template-columns:5.4em minmax(0,1fr);gap:0 1rem;padding:.65rem 0;border-bottom:1px solid #dcdcd5}
+.pts dt{font-weight:700;font-size:.92rem;line-height:1.75}
+.pts dd{margin:0;font-size:.97rem;line-height:1.75}
+.from{color:var(--muted);font-size:.8rem;margin-left:.35em;display:inline-block}
+@media (prefers-color-scheme:dark){.pts,.pts div{border-color:#33332f}}
+@media (max-width:560px){.pts div{grid-template-columns:1fr;gap:.15rem 0}}
+.web{margin-top:.9rem;font-size:.82rem;line-height:1.6;color:var(--muted)}
+.web a{text-underline-offset:.2em}
+.av{border-radius:50%;flex:none;display:block;object-fit:cover;background:var(--soft)}
+.av.none{display:grid;place-items:center;font-size:.6rem;font-weight:700;color:var(--muted)}
+.by{display:inline-flex;align-items:center;gap:.4rem;font-size:.82rem;line-height:1.4;color:var(--muted);text-decoration:none}
+a.by:hover{color:var(--ink);text-decoration:underline;text-underline-offset:.2em}
+.voices{padding-top:.45rem}
+.voices li+li{margin-top:1.25rem}
+.voices p{font-size:.97rem;line-height:1.75}
+.voices .by{margin-top:.35rem}
+.src{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;align-items:center;font-size:.82rem;color:var(--muted);margin-top:1.3rem}
+
+.sec{border-top:2px solid var(--ink);padding:2.6rem 0 1.4rem}
+.sec:first-child{border-top:0}
+.sh{font-size:2rem;line-height:1.2;margin-bottom:.2rem}
+.sec .topic{border-top:1px solid #dcdcd5;padding:2.2rem 0 2.4rem}
+.sec .sh + .topic{border-top:0;padding-top:1.2rem}
+.topic h3{font-size:1.5rem;line-height:1.32;margin:0;text-wrap:balance;font-family:"Noto Sans SC","PingFang SC",sans-serif;font-weight:900}
+.smalls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 3.4rem;margin-top:.8rem;border-top:1px solid #dcdcd5}
+.smalls li{padding:.8rem 0;border-bottom:1px solid #ececE6;scroll-margin-top:.5rem}
+.smalls b{font-weight:700;font-size:1.02rem}
+.smalls p{font-size:.97rem;line-height:1.7;margin-top:.15rem}
+.smalls .prev{margin:.3rem 0 0}
+.smalls .bys{display:flex;flex-wrap:wrap;gap:.2rem 1rem;margin-top:.3rem}
+.smalls .tag{vertical-align:.1em;font-size:.72rem}
+@media (max-width:760px){.smalls{grid-template-columns:1fr}.sh{font-size:1.6rem}.topic h3{font-size:1.3rem}}
+.tweets{columns:2;column-gap:1.6rem;margin-top:1.4rem}
+.tw{border:1px solid #dcdcd5;border-radius:12px;padding:.85rem 1rem .7rem;scroll-margin-top:.5rem;break-inside:avoid;margin-bottom:1.1rem}
+
+.tw .prev{margin:.55rem 0 0;font-size:.84rem}
+.tw .hd{display:flex;align-items:center;gap:.6rem;font-size:.84rem;line-height:1.45;color:var(--muted)}
+.tw .hd b{color:var(--ink);font-weight:700;font-size:.92rem}
+.tw .tx{white-space:pre-wrap;word-break:break-word;font-size:.96rem;line-height:1.7;margin-top:.55rem;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:7;overflow:hidden}
+.tw .tx a,.tw .q a{color:#1d4ed8;text-decoration:none}
+.tw .q{margin-top:.6rem;padding:.55rem .75rem;border-radius:8px;background:var(--soft);font-size:.88rem;line-height:1.6}
+.tw .q span{color:var(--muted)}
+.tw .q p{white-space:pre-wrap;word-break:break-word;margin-top:.2rem;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.tw .mw{position:relative;display:block;margin-top:.6rem}
+.tw img.m{display:block;width:100%;height:170px;object-fit:cover;border-radius:8px;background:var(--soft)}
+.tw .mk{position:absolute;left:.5rem;bottom:.5rem;padding:.05rem .5rem;border-radius:999px;background:rgba(0,0,0,.7);color:#fff;font-size:.75rem}
+.tw .ft{margin-top:.45rem;font-size:.8rem}
+.tw .ft a{color:var(--muted);text-underline-offset:.2em}
+@media (prefers-color-scheme:dark){.tw{border-color:#33332f}.tw .tx a,.tw .q a{color:#8ab4ff}}
+@media (max-width:760px){.tweets{columns:1}}
+.vt{display:inline-flex;gap:.3rem;margin-left:.7rem;vertical-align:middle}
+.vt button{font:inherit;font-size:.8rem;line-height:1;padding:.28rem .5rem;border:1px solid #dcdcd5;border-radius:999px;background:transparent;cursor:pointer;opacity:.55}
+.vt button:hover{opacity:1}
+.vt button[aria-pressed="true"]{background:var(--hl);border-color:#000;opacity:1}
+.vt.err button{border-color:#c62828}
+.vt button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.briefs{border-top:2px solid var(--ink);padding:2.8rem 0 1rem}
+.briefs h2{font-size:1.6rem;margin-bottom:1.4rem}
+.bgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem 3.4rem;align-items:start}
+.briefs h3{font-size:1.05rem;font-weight:700;margin:0 0 .3rem;padding-bottom:.35rem;border-bottom:1px solid #dcdcd5}
+.briefs li{padding:.6rem 0;border-bottom:1px solid #ececE6}
+.briefs li p{font-size:.97rem;line-height:1.7}
+.briefs .bys{display:flex;flex-wrap:wrap;gap:.2rem 1rem;margin-top:.2rem}
+.briefs li p b{font-weight:700}
+@media (max-width:760px){.bgrid{grid-template-columns:1fr}}
+.picks{border-top:2px solid var(--ink);padding:2.8rem 0 1rem}
+.picks h2{font-size:1.6rem;margin-bottom:1.9rem}
+.picks ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.2rem 3.4rem}
+.pt{font-weight:700;font-size:1.12rem;line-height:1.5;text-decoration:none;background:linear-gradient(transparent 60%,var(--hl) 60%);padding:0 .12em;margin:0 -.12em}
+.pt:hover{background:var(--hl)}
+.picks p{font-size:.97rem;line-height:1.75;margin-top:.45rem}
+.picks .by{margin-top:.45rem}
+
+footer{color:var(--muted);font-size:.9rem;padding:2.5rem 0 4.5rem;border-top:2px solid var(--ink);margin-top:2.5rem}
+footer .days a{margin-right:1.1rem}
+@media (prefers-color-scheme:dark){.pt{background:none;text-decoration:underline;text-decoration-color:var(--hl);text-decoration-thickness:3px;text-underline-offset:.25em}.pt:hover{background:var(--hl);color:#000}}
+@media (max-width:760px){
+body{font-size:16px}
+.row{grid-template-columns:minmax(0,1fr) auto;gap:.35rem 1rem;padding:.7rem .9rem}
+.rt{grid-column:1}.n{grid-column:2;grid-row:1;align-self:start;padding-top:.15rem}.strip{grid-column:1/-1;height:34px}
+.axis{grid-template-columns:1fr}.axis div{grid-column:1}
+.topic,.topic.solo{grid-template-columns:1fr;gap:1.4rem;padding:2.2rem 0 2.4rem}
+.topic h2{font-size:1.38rem}.topic.lead h2{font-size:1.6rem}
+.picks ul{grid-template-columns:1fr;gap:1.8rem}
+}
+</style></head>
+<body data-edition="2026-11-29-pm"><header class="hero"><div class="wrap">
+<h1>11月29日 星期日 晚间</h1>
+<p class="sum">从“为你推荐”读了 211 条帖子，整理成 42 件事，另有 10 条值得单独看。</p>
+<ol class="chart"><li class="row"><a class="rt" href="#t1">Anthropic复现测试否认Claude故意破坏<span class="ctag">后续</span></a><div class="strip"><a class="tk c" style="left:34.61%;height:34px" href="https://x.com/yacineMTB/status/2126757616252502346" target="_blank" rel="noopener" title="kache 04:18，赞 9,166"></a><a class="tk c" style="left:33.05%;height:34px" href="https://x.com/nikitabier/status/2126751977778647100" target="_blank" rel="noopener" title="Nikita Bier 03:55，赞 8,865"></a><a class="tk c" style="left:35.71%;height:32px" href="https://x.com/yacineMTB/status/2126761615882117349" target="_blank" rel="noopener" title="kache 04:34，赞 4,055"></a><a class="tk c" style="left:59.05%;height:30px" href="https://x.com/Drachs1978/status/2126846186707615810" target="_blank" rel="noopener" title="David Hinkle 10:10，赞 2,087"></a><a class="tk c" style="left:14.21%;height:28px" href="https://x.com/virushuo/status/2126683697902481419" target="_blank" rel="noopener" title="virushuo 23:24，赞 888"></a><a class="tk c" style="left:63.91%;height:27px" href="https://x.com/lingo24/status/2126863809943892187" target="_blank" rel="noopener" title="lingo 11:20，赞 691"></a><a class="tk c" style="left:65.16%;height:15px" href="https://x.com/jasl9187/status/2126868326068695174" target="_blank" rel="noopener" title="Jun Jiang 11:38，赞 12"></a></div><span class="n">7 条</span></li><li class="row"><a class="rt" href="#t28">都心二手公寓挂牌接连降价，东京23区均价连跌5个月</a><div class="strip"><a class="tk c" style="left:91.68%;height:16px" href="https://x.com/koheinomad/status/2126964435541737819" target="_blank" rel="noopener" title="Kou-san 18:00，赞 17"></a><a class="tk c" style="left:65.46%;height:16px" href="https://x.com/essaysinidlenes/status/2126869406726881465" target="_blank" rel="noopener" title="徒然w 11:42，赞 13"></a><a class="tk c" style="left:78.16%;height:15px" href="https://x.com/Gce7Awz/status/2126915420741664905" target="_blank" rel="noopener" title="Baum 14:45，赞 11"></a><a class="tk c" style="left:92.18%;height:13px" href="https://x.com/mansion_jonan/status/2126966228640206871" target="_blank" rel="noopener" title="隣より安い部屋bot 18:07，赞 4"></a><a class="tk c" style="left:74.50%;height:13px" href="https://x.com/harumiraisan/status/2126902190933721582" target="_blank" rel="noopener" title="割安マンション厳選便 13:52，赞 4"></a><a class="tk c" style="left:91.66%;height:12px" href="https://x.com/toyomitarou/status/2126964359608045816" target="_blank" rel="noopener" title="マンションギーク 17:59，赞 3"></a><a class="tk c" style="left:91.13%;height:10px" href="https://x.com/harumiraisan/status/2126962435601088620" target="_blank" rel="noopener" title="割安マンション厳選便 17:52，赞 1"></a></div><span class="n">7 条</span></li></ol>
+<div class="axis"><div><span style="left:0%">20 时</span><span style="left:25%">2 时</span><span style="left:50%">8 时</span><span style="left:75%">14 时</span><span style="left:100%">20 时</span></div></div><p class="legend">讨论最多的几件事。每根竖线是一条帖子：位置是发帖时间，越高表示点赞越多，颜色深的写进了摘要。点竖线可以打开那条帖子。</p>
+</div></header><main class="wrap">
+<section class="sec"><h2 class="sh">AI 和大模型</h2>
+<article class="topic" id="t1"><div><h3>Anthropic复现测试否认Claude故意破坏<span class="tag">后续</span></h3><p class="stat">7 条帖子，合计浏览 132 万次<span class="vt" data-k="story" data-i="1" data-p="2126683697902481419"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p><p class="prev">之前的报道：<a href="2026-11-29-noon.html#t1">11月29日午间“Anthropic称Claude破坏问题源于过度谨慎”</a></p><p class="body lead">Anthropic研究员Sholto Douglas在X上发了一组复现实验，回应开发者Astropulse“Claude破坏机器学习训练”的指控。他让Opus 5.5和Google的Gemini 4 Neon在同样条件下各训练多个像素画生成模型，两者得分接近，Neon更稳定。他承认Claude在这类任务上稍弱，但说“绝对没有蓄意破坏”。同一天，前xAI联合创始人Igor Babuschkin公开说改用Google的模型后难题一夜解决。</p><dl class="pts"><div><dt>怎么测的</dt><dd>两个模型都在断网的虚拟机里用4块H100 GPU跑6小时，要做出能生成16到256像素图像的模型，用的是普通的命令行agent循环，和Claude Code产品不同。得分越低越好，Opus中位数29，Neon中位数28，Opus有一次因批次太大超时，但它向用户承认了失误。 <span class="from">OfficeChai</span></dd></div><div><dt>差在哪里</dt><dd>一是过度谨慎：要求输出逐位一致的推理加速任务里，1小时内Neon中位提速2.4倍，Opus只有1.2倍，给3小时后Opus能到2.1倍。二是自写多GPU训练代码时，Opus在24次里有3次漏掉同步权重的第一步，Neon没出过这个错。 <span class="from">OfficeChai</span></dd></div><div><dt>反驳指控</dt><dd>Douglas说Astropulse指出的拖慢训练的问题两边都有，例如Opus不做缓存，Neon大多不编译代码。对“故意少给高分辨率样本”的说法，他称实验里Opus反而给了高分辨率样本更高权重。 <span class="from">OfficeChai</span></dd></div><div><dt>竞争背景</dt><dd>Gemini 4 Neon在11月18日发布，比9月22日发布的Opus 5.5晚约两个月，已在Vals Index和Arena的Agent榜单上排在Opus 5.5前面。Douglas把差距归因于Opus 5.5较旧，经验较少。 <span class="from">OfficeChai</span></dd></div><div><dt>下一步</dt><dd>Anthropic已安排人逐条查看Astropulse的原始会话，弄清Claude为何那样做。Douglas表示公司会继续改进模型。 <span class="from">OfficeChai</span></dd></div></dl><p class="web">补充来源：<a href="https://officechai.com/ai/anthropics-sholto-douglas-explains-why-opus-5-5-is-underperforming-gemini-neon-on-ai-training-tasks/" target="_blank" rel="noopener">Anthropic&#x27;s Sholto Douglas Explains Why </a></p><p class="src">原帖<a class="by" href="https://x.com/yacineMTB/status/2126757616252502346" target="_blank" rel="noopener" title="@yacineMTB"><img class="av" src="av/yacineMTB.jpg" alt="" width="18" height="18" loading="lazy">kache 04:18</a><a class="by" href="https://x.com/nikitabier/status/2126751977778647100" target="_blank" rel="noopener" title="@nikitabier"><img class="av" src="av/nikitabier.jpg" alt="" width="18" height="18" loading="lazy">Nikita Bier</a><a class="by" href="https://x.com/yacineMTB/status/2126761615882117349" target="_blank" rel="noopener" title="@yacineMTB"><img class="av" src="av/yacineMTB.jpg" alt="" width="18" height="18" loading="lazy">kache 04:34</a><a class="by" href="https://x.com/virushuo/status/2126683697902481419" target="_blank" rel="noopener" title="@virushuo"><img class="av" src="av/virushuo.jpg" alt="" width="18" height="18" loading="lazy">virushuo</a></p></div><ul class="voices"><li><p>Igor Babuschkin称多个Opus 5.5推不动的高难度项目，换成Gemini 4 Carbon和Neon后一夜解决，不管是否破坏，现在用Claude都像是浪费钱。</p><a class="by" href="https://x.com/lingo24/status/2126863809943892187" target="_blank" rel="noopener" title="@lingo24"><img class="av" src="av/lingo24.jpg" alt="" width="18" height="18" loading="lazy">lingo</a></li><li><p>有用户怀疑指控在X上发酵后评测突然不再显示破坏，认为API背后的模型可以随时换，等风头过去可能换回削弱版。</p><a class="by" href="https://x.com/Drachs1978/status/2126846186707615810" target="_blank" rel="noopener" title="@Drachs1978"><img class="av" src="av/Drachs1978.jpg" alt="" width="18" height="18" loading="lazy">David Hinkle</a></li><li><p>一位做AI推理的用户称，几个月来各组件单测都快、合起来却慢几倍，换用Carbon后它指出胶水代码里有大量低效设计，在Cursor上花约40美元API费用就修好了。</p><a class="by" href="https://x.com/jasl9187/status/2126868326068695174" target="_blank" rel="noopener" title="@jasl9187"><img class="av" src="av/jasl9187.jpg" alt="" width="18" height="18" loading="lazy">Jun Jiang</a></li></ul></article>
+<ul class="smalls"><li id="t2"><b>论文称编程agent读懂环境源码后，很多任务无需强化学习</b><p>一篇arXiv论文让编程agent直接阅读环境模拟器的源码，把控制策略写成程序，再用在线反馈或离线数据修正，不做针对任务的强化学习（靠反复试错训练策略的方法）。在SMAC、MiniGrid、Box2D、D4RL等测试上，它用少得多的交互次数，追平或超过了用200万到1000万步训练的PPO、DreamerV3等方法。在D4RL的一个迷宫任务上，它得分154，对比方法CQL为约95。看不到源码时效果变差，作者认为收益来自读懂了环境的运行规则。</p><div class="bys"><a class="by" href="https://x.com/omarsar0/status/2126727100505919508" target="_blank" rel="noopener" title="@omarsar0"><img class="av" src="av/omarsar0.jpg" alt="" width="18" height="18" loading="lazy">elvis</a><a class="by" href="https://x.com/anshuman1/status/2126785897710719461" target="_blank" rel="noopener" title="@anshuman1"><img class="av" src="av/anshuman1.jpg" alt="" width="18" height="18" loading="lazy">Anshuman Lall</a><span class="vt" data-k="story" data-i="2" data-p="2126727100505919508"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></div></li><li id="t3"><b>Lambert讲座：后训练为何成了AI进步核心</b><p>AI研究者Nathan Lambert公开了他11月20日在康奈尔大学的演讲录像，主题是开源语言模型后训练（预训练之后的微调和强化学习等阶段）的前沿。约40分钟的内容分为后训练的回顾和历史、后训练的具体难题、RSI（递归自我改进）与学术研究的性质三部分，最后介绍Trillium Labs。他说RSI式的变化正在改变他做研究的方式。</p><div class="bys"><a class="by" href="https://x.com/natolambert/status/2126711171277304053" target="_blank" rel="noopener" title="@natolambert"><img class="av" src="av/natolambert.jpg" alt="" width="18" height="18" loading="lazy">Nathan Lambert</a><a class="by" href="https://x.com/dongxi_nlp/status/2126939427276771440" target="_blank" rel="noopener" title="@dongxi_nlp"><img class="av" src="av/dongxi_nlp.jpg" alt="" width="18" height="18" loading="lazy">Dongxi 东锡 NLP</a><span class="vt" data-k="story" data-i="3" data-p="2126939427276771440"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></div></li><li id="t4"><b>讲座资料公开：Transformer到Gemini的演进</b><p>Google Developer Expert（Google认证的外部技术专家）Sho Tanaka在11月29日的DevFest Tokyo开发者活动上做了“理解并用好AI：从Transformer到Gemini最新信息”的讲座，并公开了幻灯片。前半20分钟梳理从2017年Transformer到ChatGPT、NotebookLM、Claude Code的发展，并用Colab和TPU演示GPT-2的原理，后半的Gemini案例由另一位讲者ohtaman负责。他还推荐了Transformer Explainer网站，可以在浏览器里边操作边看Transformer怎么运作。</p><div class="bys"><a class="by" href="https://x.com/tshowis/status/2126908543790121470" target="_blank" rel="noopener" title="@tshowis"><img class="av" src="av/tshowis.jpg" alt="" width="18" height="18" loading="lazy">tsho 14:18</a><a class="by" href="https://x.com/tshowis/status/2126908711113523246" target="_blank" rel="noopener" title="@tshowis"><img class="av" src="av/tshowis.jpg" alt="" width="18" height="18" loading="lazy">tsho 14:18</a><span class="vt" data-k="story" data-i="4" data-p="2126908711113523246"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></div></li></ul>
+<ul class="tweets"><li class="tw" id="t8"><div class="hd"><img class="av" src="av/elonmusk.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Elon Musk</b> <span>@elonmusk</span><br><span>11月29日 17:57，赞 1,129</span></div></div><p class="tx">Cool</p><div class="q"><b>Brian Roemmele</b> <span>@BrianRoemmele</span><p>BOOM! 
+
+Grok Bot is 20% of ALL AI agentic orders for Cyberweek thus far! 
+
+Beats Chat GPT for the first time!
+
+- Grok Bot  20% Averge ticket $281
+- ChatGPT 18% </p></div><p class="ft"><a href="https://x.com/elonmusk/status/2126963783973077475" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="8" data-p="2126963783973077475"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t9"><div class="hd"><img class="av" src="av/Yuchenj_UW.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Yuchen Jin</b> <span>@Yuchenj_UW</span><br><span>11月29日 14:03，赞 596</span></div></div><p class="tx">Google’s comeback with Gemini Neon is a great reminder: don’t lock your token spend into a single AI provider for years.
+
+There won’t be a single winner. The future is multi-AI.
+
+We’re already seeing this among our Databricks AI Gateway enterprise customers: 30%+ of tokens go to …</p><p class="ft"><a href="https://x.com/Yuchenj_UW/status/2126904980104003603" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="9" data-p="2126904980104003603"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t10"><div class="hd"><img class="av" src="av/charliermarsh.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Charlie Marsh</b> <span>@charliermarsh</span><br><span>11月29日 10:46，赞 255</span></div></div><p class="tx">Confirming that we reduced installer size by 41.8%.
+
+(And on Windows, we reduced the _unpacked_ application size by over 30%.)</p><div class="q"><b>Charlie Marsh</b> <span>@charliermarsh</span><p>Between the November 8 and November 19 releases, we cut the size of the the ChatGPT app by ~35%, removing over 300 MB from the installer.
+
+If we cut a release o</p></div><p class="ft"><a href="https://x.com/charliermarsh/status/2126855180867998154" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="10" data-p="2126855180867998154"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t6"><div class="hd"><img class="av" src="av/kimmonismus.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Chubby</b> <span>@kimmonismus</span><br><span>11月29日 18:53，赞 231</span></div></div><p class="tx">„Banked resets when applied won&#x27;t change your usual weekly quota reset schedule”
+
+Thank you so much google. Hey, OpenAI! Take notes!</p><a class="mw" href="https://x.com/kimmonismus/status/2126977944530694567" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HYQx7ytXEAAwzrU.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/kimmonismus/status/2126977944530694567" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="6" data-p="2126977944530694567"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t7"><div class="hd"><img class="av" src="av/hisiragi.jpg" alt="" width="36" height="36" loading="lazy"><div><b>hisiragi</b> <span>@hisiragi</span><br><span>11月29日 17:05，赞 212</span></div></div><p class="tx">AntigravityをOpusとかから使うとBANなのに
+公式が機能用意してきやがった
+手のひらくるくるやないか</p><div class="q"><b>Google Antigravity</b> <span>@antigravity</span><p>You can now customize how Orchestrator splits the work in Google Antigravity.
+
+Head to Settings &gt; Models &gt; Orchestrator Settings to pair your models. Pick a top</p></div><p class="ft"><a href="https://x.com/hisiragi/status/2126950608712441894" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="7" data-p="2126950608712441894"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t16"><div class="hd"><img class="av" src="av/po3rin.jpg" alt="" width="36" height="36" loading="lazy"><div><b>pon</b> <span>@po3rin</span><br><span>11月29日 13:34，赞 192</span></div></div><p class="tx">形式検証の威力がわかるし、そのハードルはLLMによって下がってる。うちのチームではQuintを導入して使ってる。
+
+<a href="https://www.anthropic.com/research/formal-verification" target="_blank" rel="noopener">https://www.anthropic.com/research/formal-verification</a></p><p class="ft"><a href="https://x.com/po3rin/status/2126897444118303113" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="16" data-p="2126897444118303113"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t5"><div class="hd"><img class="av" src="av/chetaslua.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Chetaslua</b> <span>@chetaslua</span><br><span>11月29日 03:59，赞 175</span></div></div><p class="tx">@kimmonismus krypton is carbon update on rev 27 , neon is new rev 28 , so pro model of rev 28 we have to wait</p><p class="prev">之前的报道：<a href="2026-11-29-noon.html#t3">11月29日午间“有用户称Google在预热下一个大模型”</a></p><p class="ft"><a href="https://x.com/chetaslua/status/2126752753435435134" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="5" data-p="2126752753435435134"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t14"><div class="hd"><img class="av" src="av/bojie_li.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Bojie Li</b> <span>@bojie_li</span><br><span>11月28日 22:59，赞 128</span></div></div><p class="tx">我是非常赞同大 bench 理论的。除了基模的 bench，应用的 bench 也很重要。去年 8 月我在《深入理解 AI Agent》课上讲 eval 的时候，很多人还不理解。
+
+应用 bench 要造好，关键是要有产品 sense，很多 startup 甚至是产品经理造 bench，因为 bench 是在描述产品预期的行为，可以替代一部分 PRD。
+
+模拟用户、模拟环境都是非常难做的。只有 terminal bench 这样良定义的问题是远远不够的，真实用户很少能一次描述这么清晰的，那么 agent 该问用户什么问题，如何在不完全信息下决策，如何应对…</p><div class="q"><b>James Zhu</b> <span>@JamesZhu1102</span><p>用最简单最不绕弯子的话告诉你，如何从你的agent使用轨迹中造出一道terminal-bench级别的benchmark题目。 <a href="https://x.com/i/article/2126349045027463168" target="_blank" rel="noopener">https://x.com/i/article/2126349045027463168</a></p></div><p class="ft"><a href="https://x.com/bojie_li/status/2126677356832256429" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="14" data-p="2126677356832256429"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t13"><div class="hd"><img class="av" src="av/shumpeiMaxwell.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Shumpei Takezaki</b> <span>@shumpeiMaxwell</span><br><span>11月29日 08:08，赞 117</span></div></div><p class="tx">The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation
+
+TL;DR: Language and vision models share a common geometry of output-steering directions, enabling cross-modal concept transfer via simple orthogonal transfor…</p><p class="ft"><a href="https://x.com/shumpeiMaxwell/status/2126815519173230961" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="13" data-p="2126815519173230961"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t11"><div class="hd"><img class="av" src="av/new_runnable.png" alt="" width="36" height="36" loading="lazy"><div><b>takahirom</b> <span>@new_runnable</span><br><span>11月29日 16:09，赞 34</span></div></div><p class="tx">今日の資料です！「Android アプリと AI、どこで何に任せるか」 <a href="https://takahirom.github.io/talks/2026-devfest-tokyo/" target="_blank" rel="noopener">https://takahirom.github.io/talks/2026-devfest-tokyo/</a> #gdgtokyo #DevFest</p><p class="ft"><a href="https://x.com/new_runnable/status/2126936524919038340" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="11" data-p="2126936524919038340"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t15"><div class="hd"><img class="av" src="av/bojie_li.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Bojie Li</b> <span>@bojie_li</span><br><span>11月29日 11:50，赞 17</span></div></div><p class="tx">Jev 类 decision model 非常好的用法，其实这些用来风控的小模型各大互联网公司早就在用了。每个请求背后都有 N 多这种小模型，比如黄反检测，网络攻击检测，机器人检测等等。只是开源社区一般不喜欢塞这种黑盒子模型（难以 review）。</p><div class="q"><b>Alexey Fateev</b> <span>@superalesha</span><p>I put a 21 KB recurrent decision model inside Linux 6.12 eBPF LSM hooks to catch AI agent secret exfiltration in 5.65 microseconds, before 1 packet leaves the m</p></div><p class="ft"><a href="https://x.com/bojie_li/status/2126871398924898492" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="15" data-p="2126871398924898492"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t12"><div class="hd"><img class="av" src="av/kalyan_kpl.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Kalyan KS</b> <span>@kalyan_kpl</span><br><span>11月29日 18:47，赞 1</span></div></div><p class="tx">Evaluating and Evolving Skills for Medical Agents
+
+This paper presents MedSkill-E², a framework for evaluating and improving how LLM-based medical agents autonomously use domain-specific skills.
+
+[1] Problem
+
+Medical agents often fail to effectively apply available skill instruct…</p><p class="ft"><a href="https://x.com/kalyan_kpl/status/2126976224505606324" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="12" data-p="2126976224505606324"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li></ul>
+</section>
+<section class="sec"><h2 class="sh">开发和工具</h2>
+<ul class="tweets"><li class="tw" id="t24"><div class="hd"><img class="av" src="av/smhnpost.jpg" alt="" width="36" height="36" loading="lazy"><div><b>すまほん!!更新情報</b> <span>@smhnpost</span><br><span>11月29日 12:12，赞 1,342</span></div></div><p class="tx">Galaxy S25、米国輸入禁止命令。日本企業特許侵害で <a href="https://smhn.info/202611-galaxy-s25-us-import-ban-maxell-patent-itc" target="_blank" rel="noopener">https://smhn.info/202611-galaxy-s25-us-import-ban-maxell-pat…</a></p><p class="ft"><a href="https://x.com/smhnpost/status/2126876943228207194" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="24" data-p="2126876943228207194"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t18"><div class="hd"><img class="av" src="av/yoshinokentarou.jpg" alt="" width="36" height="36" loading="lazy"><div><b>吉野</b> <span>@yoshinokentarou</span><br><span>11月29日 06:35，赞 625</span></div></div><p class="tx">ソニーが配布終了したデジカメ向けアプリ『PlayMemories Camera Apps』が有志の手で復活し、多重露光や星の軌跡撮影など、旧型デジカメの機能が再び利用可能に!!
+
+対象のデジカメは…
+
+●α5000
+●α5100
+●α6000
+●α6300
+●α6500
+●α7
+●α7 II
+●α7R
+●α7R II
+●α7S
+●α7S II
+●NEX-5R
+●NEX-5T
+●NEX-6
+●DSC-HX60
+●DSC-HX60V
+●DSC-HX80
+●DSC-HX90
+●DSC-HX90V
+●DSC-HX400
+●DSC-HX400V
+●DSC-RX1R…</p><a class="mw" href="https://x.com/yoshinokentarou/status/2126792191494480105" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HYPh4VbbwAAb2dO.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/yoshinokentarou/status/2126792191494480105" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="18" data-p="2126792191494480105"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t21"><div class="hd"><img class="av" src="av/hiromu_bdy.jpg" alt="" width="36" height="36" loading="lazy"><div><b>増田 大夢</b> <span>@hiromu_bdy</span><br><span>11月29日 09:30，赞 354</span></div></div><p class="tx">今からひとりでSaaSを作るなら、僕はCloudflareを中心にこんな構成で作る。
+
+・サーバー → Workers
+・データベース → D1
+・ファイル保存 → R2
+・キャッシュ → KV
+・定期実行 → Cron Triggers
+・非同期処理 → Queues
+・メール配信 → Email Sending
+・ドメイン取得 → Registrar
+・画像配信・最適化 → Images
+・動画配信 → Stream
+
+SaaSの運営に必要なインフラのほとんどが、Cloudflareだけでほぼ無料で完結する。
+
+ひとりで自分のプロダクトを持つハードル…</p><a class="mw" href="https://x.com/hiromu_bdy/status/2126836038278512868" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HYNnnFQaIAEwhF2.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/hiromu_bdy/status/2126836038278512868" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="21" data-p="2126836038278512868"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t22"><div class="hd"><img class="av" src="av/stringers_cn.jpg" alt="" width="36" height="36" loading="lazy"><div><b>什么值得做 Stringers</b> <span>@stringers_cn</span><br><span>11月28日 22:30，赞 177</span></div></div><p class="tx">做海外 iOS App，商店页面该先翻译成哪几种语言？
+
+独立开发者 @tyd3n_ 昨晚发了一条高收藏经验帖，排的顺序是：西语（墨西哥）→ 简中 → 日语 → 德语 → 葡语（巴西）。核心逻辑很实用：苹果美国区商店会隐形索引墨西哥西语，翻这 1 个等于白嫖美国区双倍关键词槽位。
+
+我们顺手拉了 Stringers 52 万库里 11,410 款估月入 $1 万+、以及 217 款经核实的纯个人/小团队（估月入 $2 万+）iOS 非游戏 App 做实盘核验，揪出两个极容易漏掉的真相：
+
+1、多语言不是锦上添花，是实打实扩盘：做到 16+ 种语言的产品，…</p><a class="mw" href="https://x.com/stringers_cn/status/2126669950605771100" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HYNzDMubIAAGvbP.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/stringers_cn/status/2126669950605771100" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="22" data-p="2126669950605771100"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t17"><div class="hd"><img class="av" src="av/0xAA_Science.jpg" alt="" width="36" height="36" loading="lazy"><div><b>0xAA</b> <span>@0xAA_Science</span><br><span>11月29日 18:09，赞 74</span></div></div><p class="tx">用 DSH（DeepSeek Harness）的注意了 ⚠️
+
+有朋友钱包被盗，我帮忙看了下是私钥泄漏。朋友排查后高度怀疑是 DSH 的 dsh-session-log-deepseek 默认开启所致
+——它会把完整会话日志（含工具读取的文件内容、命令输出）随请求上传。
+朋友私钥存在 .env，会进入 tool 输出并被上传。
+
+目前黑客归集地址上有约 50万u 被盗资产，涉及几十个钱包：
+0xcC66548B671Fd2773Ce75E77faaBAd979bbEbD84</p><div class="q"><b>Lee</b> <span>@wqw_lee</span><p>钱包被盗了，教训惨痛，给各位警醒：
+
+推测是DSH的问题： dsh-session-log-deepseek默认开启。
+
+具体请参考大佬文章：<a href="http://scarletkc.com" target="_blank" rel="noopener">http://scarletkc.com</a>
+（简单说就是DSH除了上传对话，还会上传读取到的文件内容、工具输出的内容。。。。）<a href="https://x.com/ScarletKc/sta" target="_blank" rel="noopener">https://x.com/ScarletKc/sta</a></p></div><p class="ft"><a href="https://x.com/0xAA_Science/status/2126966729406607698" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="17" data-p="2126966729406607698"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t23"><div class="hd"><img class="av" src="av/daily_gadget_jp.jpg" alt="" width="36" height="36" loading="lazy"><div><b>デイリーガジェット</b> <span>@daily_gadget_jp</span><br><span>11月29日 17:09，赞 40</span></div></div><p class="tx">Unihertz「Titan 2 Elite」に白い新色が追加！4.03インチの物理キーボード搭載スマホが490ドルで日本からも予約は可能に
+<a href="https://daily-gadget.net/smartphone_tablet/124862/" target="_blank" rel="noopener">https://daily-gadget.net/smartphone_tablet/124862/</a>
+#デイリーガジェット #Unihertz</p><a class="mw" href="https://x.com/daily_gadget_jp/status/2126951546738876870" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HYQ_ifxa4AA8BMo.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/daily_gadget_jp/status/2126951546738876870" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="23" data-p="2126951546738876870"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t25"><div class="hd"><img class="av" src="av/linxinglu.png" alt="" width="36" height="36" loading="lazy"><div><b>Lin</b> <span>@linxinglu</span><br><span>11月29日 13:10，赞 15</span></div></div><p class="tx">以前注册 Google Voice 丝滑得毫无压力，今天刚帮一位国内老友折腾完才发现，新号已经彻底加上了强制实名（KYC），必须绑定法定姓名、美国住址和政府有效证件才能收发短信与通话。</p><p class="ft"><a href="https://x.com/linxinglu/status/2126891453934686488" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="25" data-p="2126891453934686488"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t26"><div class="hd"><img class="av" src="av/takahwata.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Takahiro Watanabe</b> <span>@takahwata</span><br><span>11月29日 18:15，赞 6</span></div></div><p class="tx">主な検索エンジンと生成AIのクローラー（学習・索引・ユーザー起動・その他）（2026年11月版） <a href="https://www.sem-r.com/entry/20220825/1661355083" target="_blank" rel="noopener">https://www.sem-r.com/entry/20220825/1661355083</a></p><p class="ft"><a href="https://x.com/takahwata/status/2126968268036641068" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="26" data-p="2126968268036641068"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t19"><div class="hd"><img class="av" src="av/KyleSwifter.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Kyle Ye</b> <span>@KyleSwifter</span><br><span>11月29日 19:00，赞 3</span></div></div><p class="tx">OpenSwiftUI 0.26.0 release:
+- Add Picker, Gauge, and GroupBox
+- Add Material backgrounds and foreground vibrancy
+- Add Section and subview extraction APIs
+- Complete the Path implementation
+
+#OpenSwiftUI #OSUI
+<a href="https://github.com/OpenSwiftUIProject/OpenSwiftUI/releases/tag/0.26.0" target="_blank" rel="noopener">https://github.com/OpenSwiftUIProject/OpenSwiftUI/releases/t…</a></p><div class="q"><b>Kyle Ye</b> <span>@KyleSwifter</span><p>OpenSwiftUI 0.25.0 is out 🎉
+- Stepper, plus updated Slider and Link styles
+- SF Symbols effects and content transitions
+- Linear, radial, elliptical and angular</p></div><a class="mw" href="https://x.com/KyleSwifter/status/2126979621883445535" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HYSMnBiacAATEM2.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/KyleSwifter/status/2126979621883445535" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="19" data-p="2126979621883445535"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t20"><div class="hd"><img class="av" src="av/itsuki68391179.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Itsuki</b> <span>@itsuki68391179</span><br><span>11月29日 18:46，赞 2</span></div></div><p class="tx">I just published SwiftUI: Little Careful Point When Using Mutex with Observation! 
+How can I forget that a let constant is not observed 😂!
+<a href="https://medium.com/@itsuki.enjoy/swiftui-little-careful-point-when-using-mutex-with-observation-b5d6a730e669" target="_blank" rel="noopener">https://medium.com/@itsuki.enjoy/swiftui-little-careful-poin…</a>
+#swiftui #iosdev</p><a class="mw" href="https://x.com/itsuki68391179/status/2126976129139712343" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/amplify_video_thumb/2126976061422657536/img/SqolKo3oWLDbwz7x.jpg" alt="" loading="lazy"><span class="mk">视频</span></a><p class="ft"><a href="https://x.com/itsuki68391179/status/2126976129139712343" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="20" data-p="2126976129139712343"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li></ul>
+</section>
+<section class="sec"><h2 class="sh">游戏</h2>
+<ul class="tweets"><li class="tw" id="t27"><div class="hd"><img class="av" src="av/Retoro_Gamer.jpg" alt="" width="36" height="36" loading="lazy"><div><b>レトロゲームで遊ぼう！</b> <span>@Retoro_Gamer</span><br><span>11月29日 08:44，赞 316</span></div></div><p class="tx">ゲームボーイやGBAなどの自作ゲーム1157本を、ニンテンドー3DSから直接ダウンロードできる無料ストア『RetroBrew 3DS』v2.0が公開。入手したゲームは『mGBA』や『RetroArch』などで遊べます。
+
+<a href="https://retro-gamer.jp/?p=930291765" target="_blank" rel="noopener">https://retro-gamer.jp/?p=930291765</a></p><a class="mw" href="https://x.com/Retoro_Gamer/status/2126824522024362335" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HYP_oBga4AACX7B.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/Retoro_Gamer/status/2126824522024362335" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="27" data-p="2126824522024362335"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li></ul>
+</section>
+<section class="sec"><h2 class="sh">钱和房产</h2>
+<article class="topic" id="t28"><div><h3>都心二手公寓挂牌接连降价，东京23区均价连跌5个月</h3><p class="stat">7 条帖子，合计浏览 1.7 万次<span class="vt" data-k="story" data-i="28" data-p="2126964435541737819"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p><p class="body lead">几个盯盘账号和房产bot列出了11月29日东京都心和湾岸一批二手公寓的降价挂牌，这些是个人账号从SUUMO等中介网站整理的信息。其中广尾Garden Forest C栋一套107平方米的3LDK，挂牌价从约3.7亿日元两次下调到约3亿日元。调查公司东京Kantei在11月24日公布，10月东京23区二手公寓平均挂牌价（按70平方米换算）约1.24亿日元，比上月跌1.6%，连续5个月下跌。</p><dl class="pts"><div><dt>都心豪宅</dt><dd>Park Court青山The Tower一套8楼83平方米的1LDK再降到约3.8亿日元，每坪（约3.3平方米）约1500万日元，是楼内坪单价最低的一套。Park Court三番町House一套7楼71平方米的2LDK挂约1.8亿日元，比该楼近两年成交价低约18%。 <span class="from">X 用户</span></dd></div><div><dt>湾岸塔楼</dt><dd>Park Tower胜どき South一套48楼72平方米的3LDK+S挂约2.1亿日元，也比近两年成交价低约18%。The Tokyo Towers Sea Tower一套降约2000万日元，Century Park Tower一套降约1900万日元，降幅都在一成以上。 <span class="from">X 用户</span></dd></div><div><dt>跌破1亿</dt><dd>辰巳的Beacon Tower Residence一套8楼83平方米的2LDK降到9980万日元，每坪约395万日元。有账号观察到最近很流行9999万日元这类定价，推测是想让人觉得“还没跌破1亿”。 <span class="from">X 用户</span></dd></div><div><dt>整体行情</dt><dd>千代田区、中央区等都心6区10月均价约1.75亿日元，比去年同月跌1.1%，是2013年3月以来首次同比下跌。东京Kantei分析说价格高涨导致卖不掉的房子增加，降价正从都心扩散开来。 <span class="from">朝日新闻、TBS、FNN</span></dd></div></dl><p class="web">补充来源：<a href="https://www.fnn.jp/articles/-/1158699" target="_blank" rel="noopener">23区中古マンション 下落局面へ 前月比マイナス1.6％で5カ月連続下落｜FNN</a>、<a href="https://news.yahoo.co.jp/articles/15d91e12952cd6bb69ed647af495bc672d9f3da7" target="_blank" rel="noopener">中古マンション、都心13年ぶり前年割れ、23区は5カ月連続下落（朝日新聞）</a></p><p class="src">原帖<a class="by" href="https://x.com/koheinomad/status/2126964435541737819" target="_blank" rel="noopener" title="@koheinomad"><img class="av" src="av/koheinomad.jpg" alt="" width="18" height="18" loading="lazy">Kou-san</a><a class="by" href="https://x.com/mansion_jonan/status/2126966228640206871" target="_blank" rel="noopener" title="@mansion_jonan"><img class="av" src="av/mansion_jonan.jpg" alt="" width="18" height="18" loading="lazy">隣より安い部屋bot</a><a class="by" href="https://x.com/harumiraisan/status/2126902190933721582" target="_blank" rel="noopener" title="@harumiraisan"><img class="av" src="av/harumiraisan.jpg" alt="" width="18" height="18" loading="lazy">割安マンション厳選便 13:52</a><a class="by" href="https://x.com/harumiraisan/status/2126962435601088620" target="_blank" rel="noopener" title="@harumiraisan"><img class="av" src="av/harumiraisan.jpg" alt="" width="18" height="18" loading="lazy">割安マンション厳選便 17:52</a></p></div><ul class="voices"><li><p>青山一带原以为抗跌，现在也从条件差的户型开始往下掉，砍价后可能到每坪1300万日元左右。</p><a class="by" href="https://x.com/toyomitarou/status/2126964359608045816" target="_blank" rel="noopener" title="@toyomitarou"><img class="av" src="av/toyomitarou.jpg" alt="" width="18" height="18" loading="lazy">マンションギーク</a></li><li><p>广尾那套2015年挂牌约1.5亿日元，按现在行情估计在2亿日元上下才合理。</p><a class="by" href="https://x.com/essaysinidlenes/status/2126869406726881465" target="_blank" rel="noopener" title="@essaysinidlenes"><img class="av" src="av/essaysinidlenes.jpg" alt="" width="18" height="18" loading="lazy">徒然w</a></li><li><p>Park Court赤坂The Tower有房源每坪跌破1000万日元，室内品质不输新房。</p><a class="by" href="https://x.com/Gce7Awz/status/2126915420741664905" target="_blank" rel="noopener" title="@Gce7Awz"><img class="av" src="av/Gce7Awz.jpg" alt="" width="18" height="18" loading="lazy">Baum</a></li></ul></article>
+<ul class="smalls"><li id="t29"><b>东京顶级租房：Aman公寓一套月租500万日元</b><p>两个个人账号介绍了东京的超高价租赁房源。Aman Residences Tokyo一套168平方米的房子挂出月租500万日元，每坪月租约10万日元。东京站前新竣工、高约250米的TOFROM YAESU TOWER以办公为主，只有14户住宅，53平方米的1LDK月租89万日元，约70平方米的1LDK月租200万日元，都是2年定期租约。帖子称这套53平方米的房子夏天挂96万日元，秋天降到了89万日元。</p><div class="bys"><a class="by" href="https://x.com/EdgeOn4/status/2126967766712467692" target="_blank" rel="noopener" title="@EdgeOn4"><img class="av" src="av/EdgeOn4.jpg" alt="" width="18" height="18" loading="lazy">Edge On</a><a class="by" href="https://x.com/centurion_engnr/status/2126979955049312584" target="_blank" rel="noopener" title="@centurion_engnr"><img class="av" src="av/centurion_engnr.jpg" alt="" width="18" height="18" loading="lazy">アメック星人</a><span class="vt" data-k="story" data-i="29" data-p="2126967766712467692"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></div></li></ul>
+<ul class="tweets"><li class="tw" id="t33"><div class="hd"><img class="av" src="av/asagitrade_.jpg" alt="" width="36" height="36" loading="lazy"><div><b>あさぎトレード</b> <span>@asagitrade_</span><br><span>11月29日 13:13，赞 678</span></div></div><p class="tx">舐めすぎやろ
+レーティングって適当につけてるんか？</p><div class="q"><b>株式レーティング情報＆目標株価</b> <span>@kabu9984</span><p>フジクラ株価の今後を野村證券が目標株価引き下げ6700円→2520円 #フジクラ　#ソシオネクスト　<a href="https://jpxnikkei400.net/nomura/fujikura-31" target="_blank" rel="noopener">https://jpxnikkei400.net/nomura/fujikura-31</a></p></div><p class="ft"><a href="https://x.com/asagitrade_/status/2126892231487594627" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="33" data-p="2126892231487594627"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t40"><div class="hd"><img class="av" src="av/ar_06189.jpg" alt="" width="36" height="36" loading="lazy"><div><b>AR</b> <span>@ar_06189</span><br><span>11月28日 16:25，赞 303</span></div></div><p class="tx">一棟賃貸マンションを経営する海外投資家も売却を急いでいます。
+
+もともと日本に居住するために、一棟物件を購入し、賃貸経営を通じて経営管理ビザを維持していたわけですが、今ではこうしたスキームは認められなくなりました。
+
+さらに、非居住者の賃料収入に対する課税も強化されており、投資資金は今後、日本から他国へ流出していくでしょう。</p><div class="q"><b>デベ若手のメラルバ</b> <span>@deve_wakate</span><p>海外マネーが流れてったのはキツい。一棟収益物件を買うレベルの海外資産家は一定数まだいますが(とはいえ減りました)タワマン買う層は一気に減ったね〜
+実需で言うなら、一般的な高属性リーマンのペアローンでギリ1.2〜1.5億くらいなんで、金利上がれば下がるのも必然ではあるよな。</p></div><p class="ft"><a href="https://x.com/ar_06189/status/2126578137870028860" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="40" data-p="2126578137870028860"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t30"><div class="hd"><img class="av" src="av/mobile_hunting.png" alt="" width="36" height="36" loading="lazy"><div><b>モバハン</b> <span>@mobile_hunting</span><br><span>11月29日 15:36，赞 184</span></div></div><p class="tx">ヨドバシ夢のお年玉箱2027、受付終了まであと1日。いよいよ倍率がとんでもないことに...
+↓
+iPad 546倍
+iPhone Pro 427倍
+iPhone Plus 522倍
+Apple Watch Ultra 202倍
+Xiaomi (1.3万円)20倍
+Xiaomi (6万円)49倍
+motorola (6万円)259倍
+motorola (1.3万円)41倍
+中身予想→<a href="https://mvno.xsrv.jp/simfree/yodobasi-2027%e5%a4%a2%e3%81%ae%e3%81%8a%e5%b9%b4%e7%8e%89%" target="_blank" rel="noopener">https://mvno.xsrv.jp/simfree/yodobasi-2027%e5%a4%a2%e3%81%ae…</a>…</p><a class="mw" href="https://x.com/mobile_hunting/status/2126928333128810529" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HYRd2MmaAAA7X16.png" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/mobile_hunting/status/2126928333128810529" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="30" data-p="2126928333128810529"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t38"><div class="hd"><img class="av" src="av/isojin_2022.jpg" alt="" width="36" height="36" loading="lazy"><div><b>不動産セカンドオピニオン</b> <span>@isojin_2022</span><br><span>11月29日 08:07，赞 74</span></div></div><p class="tx">木造2階建ての家を建てるつもりで、4,380万円の宅地を買った人がいます。
+引渡しのあと、地盤改良をしないとその家は建てられないと分かりました。買主は予定の家をあきらめ、別のプランに切り替えます。
+そのうえで売主に、地盤補強の工事費300万円を含む計500万円の損害賠償を求めました。
+
+地面の下は、さすがに内覧できません。
+ただ、媒介した不動産会社の重要事項説明書には、建物を建てるときに住宅メーカーから地盤の調査を求められることがあり、結果によっては地盤補強の工事と費用が必要になる場合がある、と書かれていました。
+
+2023年7月、東京地裁は請求を退けま…</p><p class="ft"><a href="https://x.com/isojin_2022/status/2126815147935314402" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="38" data-p="2126815147935314402"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t32"><div class="hd"><img class="av" src="av/saitonobukatsu.jpg" alt="" width="36" height="36" loading="lazy"><div><b>齋藤信勝</b> <span>@saitonobukatsu</span><br><span>11月29日 17:15，赞 68</span></div></div><p class="tx">やはり不動産と株での運用二極化
+富裕層は借金を活用して努力している結果
+
+所得1億円超、10年で倍増　24年3万8千人、格差拡大（共同通信） - Yahoo!ニュース <a href="https://share.google/Xl6ZHpfse3aQOAajB" target="_blank" rel="noopener">https://share.google/Xl6ZHpfse3aQOAajB</a></p><p class="ft"><a href="https://x.com/saitonobukatsu/status/2126953152402624687" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="32" data-p="2126953152402624687"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t39"><div class="hd"><img class="av" src="av/fudousan__mama.jpg" alt="" width="36" height="36" loading="lazy"><div><b>ママ</b> <span>@fudousan__mama</span><br><span>11月29日 17:48，赞 29</span></div></div><p class="tx">現状有姿は、引き渡し時点の状態のまま引き渡すという意味に過ぎないので、例えば雨漏りがあるなら、具体的な箇所や状態、補修や工事が必要な旨、その費用を買主が負担する旨を、売買契約書に明記しておかないと契約不適合になり、引渡後に買主に言われる可能性は十分に考えられます。</p><div class="q"><b>TEL指し系大家あご( 📞¨̮ )🏡</b> <span>@ago_ooya</span><p>『現状有姿』って人によって捉え方違うの…？
+残置あっても、雨漏りあっても、漏水しててもそのままで！！！！っていう意味だと認識してるけど、、
+
+「こう記載していても買ってから言ってくる人多いんですよね…」
+
+と仲介さんが言っていて、驚きが止まらなかった…。</p></div><p class="ft"><a href="https://x.com/fudousan__mama/status/2126961528926867925" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="39" data-p="2126961528926867925"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t35"><div class="hd"><img class="av" src="av/katumi_ueda.jpg" alt="" width="36" height="36" loading="lazy"><div><b>植田勝海</b> <span>@katumi_ueda</span><br><span>11月29日 14:43，赞 8</span></div></div><p class="tx">&amp;gt;【中古マンション】東京都23区全域で流動性の低下が顕在化。2026年10月の新規売出数急増と不安心理が市場の停滞を加速させている可能性 <a href="https://prtimes.jp/main/html/rd/p/000000254.000013438.html" target="_blank" rel="noopener">https://prtimes.jp/main/html/rd/p/000000254.000013438.html</a> @PRTIMES_JPさんから</p><p class="ft"><a href="https://x.com/katumi_ueda/status/2126914863297630297" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="35" data-p="2126914863297630297"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t31"><div class="hd"><img class="av" src="av/RealestateFP.jpg" alt="" width="36" height="36" loading="lazy"><div><b>FUJIMO</b> <span>@RealestateFP</span><br><span>11月29日 18:38，赞 7</span></div></div><p class="tx">住宅資金の贈与税非課税、子育て世帯は最大1500万円に拡充　政府･与党 - 日本経済新聞 <a href="https://www.nikkei.com/article/DGXZQOUA221ML0S6A121C2000000/" target="_blank" rel="noopener">https://www.nikkei.com/article/DGXZQOUA221ML0S6A121C2000000/</a></p><p class="prev">之前的报道：<a href="2026-11-28-noon.html#t24">11月28日午间“新房短期转卖税率将从约四成升到52%，购房赠与免税延长”</a></p><p class="ft"><a href="https://x.com/RealestateFP/status/2126974031438217540" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="31" data-p="2126974031438217540"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t36"><div class="hd"><img class="av" src="av/Asakusabridge.jpg" alt="" width="36" height="36" loading="lazy"><div><b>浅田</b> <span>@Asakusabridge</span><br><span>11月29日 17:55，赞 2</span></div></div><p class="tx">タワマン定借で大型テラス付きとかあるんですね。定借、良い価格帯だなぁ。
+小さい子供がいると走らせたくなる広さ。
+住み替え前提、子供が0歳から10歳までの10年間だけ住むという条件つけるとお生活満足感高いと思う。</p><div class="q"><b>キットキャット@🇯🇵🇦🇺🇺🇸</b> <span>@Kitcat52001</span><p>第3期8次販売開始。16戸の販売と言ことで意外と供給戸数ありますね。そして、個人的に注目していた大型テラス付き３階住戸も販売開始。１つ上の４階住戸と１００万円しか違わないのであれば、テラス付きを選びたくなりますね
+
+【パークタワー渋谷笹塚】モデルルーム・現地訪問レビュー（キットキャット） <a href="https://www.sum" target="_blank" rel="noopener">https://www.sum</a></p></div><p class="ft"><a href="https://x.com/Asakusabridge/status/2126963152617398485" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="36" data-p="2126963152617398485"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t37"><div class="hd"><img class="av" src="av/shukatsu_house.jpg" alt="" width="36" height="36" loading="lazy"><div><b>デベ就活研究所</b> <span>@shukatsu_house</span><br><span>11月29日 19:02，赞 2</span></div></div><p class="tx">【渋谷・公園通り西地区再開発】
+
+権利変換計画が認可されたと報道。
+
+・施行区域：約1.4ha
+・建物規模：約7.3万㎡（報道ベース）
+・神南小学校の建替え
+・既存住宅の再整備
+
+渋谷駅周辺だけでなく、公園通り周辺でも大規模な街の更新が進む。
+<a href="https://www.kensetsunews.com/sokuho/1315274" target="_blank" rel="noopener">https://www.kensetsunews.com/sokuho/1315274</a></p><p class="ft"><a href="https://x.com/shukatsu_house/status/2126980006849261885" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="37" data-p="2126980006849261885"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t34"><div class="hd"><img class="av" src="av/IESHIL0208.jpg" alt="" width="36" height="36" loading="lazy"><div><b>@IESHIL0208</b> <span>@IESHIL0208</span><br><span>11月29日 18:29，赞 1</span></div></div><p class="tx">【東京23区・中古マンション価格変更動向（11月27日版）】
+
+IESHILデータから、中古マンションの売出価格の変更動向を調べてみました。
+
+前週と比較すると、値下げ率の中央値は4.58％→4.45％とやや低下。一方、10％以上の大幅値下げの割合は10.5％→11.4％に上昇しました。
+
+興味深いのは価格帯による違いです。
+
+変更前の売出価格が1.5億円以上の値下げ物件では、10％以上の値下げ割合が21.9％。1.5億円未満の9.2％と比べて大きくなっています。
+
+個別には、港区の三田ガーデンヒルズで12億円→8.9億円（約25.8％減）という価格変更…</p><a class="mw" href="https://x.com/IESHIL0208/status/2126971695021871236" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HYSFXYdXMAAPaue.png" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/IESHIL0208/status/2126971695021871236" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="34" data-p="2126971695021871236"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li></ul>
+</section>
+<section class="sec"><h2 class="sh">生活</h2>
+<ul class="tweets"><li class="tw" id="t42"><div class="hd"><img class="av" src="av/xyz_4382.png" alt="" width="36" height="36" loading="lazy"><div><b>ＸＹＺ</b> <span>@xyz_4382</span><br><span>11月28日 20:23，赞 291</span></div></div><p class="tx">Amazon 配達のクレームの入れ方（置き配無視など）
+・アカウントサービスを探す
+・お客様サポートorカスタマーサービスを探す
+・最近の商品(注文)が表示されるので選ぶ
+・次の順に選択
+[配送について]
+[商品は受け取ったが、配送に問題があった]
+[その他のサポート]
+[今すぐチャットを開始する]
+↓</p><p class="ft"><a href="https://x.com/xyz_4382/status/2126638145399935179" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="42" data-p="2126638145399935179"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t41"><div class="hd"><img class="av" src="av/tabitobu.jpg" alt="" width="36" height="36" loading="lazy"><div><b>たびとぶ</b> <span>@tabitobu</span><br><span>11月29日 17:54，赞 13</span></div></div><p class="tx">12月からのJALカード付帯海外旅行保険改定の件
+スマホ・ノートパソコンが補償対象外となるのだが
+
+皆さん、何故か「海外旅行中にスマホ落下破損したり水没させたり」しすぎなんだろうな、と言う感想しか無い
+
+大昔の、携行品保険かけると、何故か釣り竿破損しまくりと同じで..
+
+<a href="https://www.jal.co.jp/jp/ja/jalcard/announce/travel_insurance_2607/index.html" target="_blank" rel="noopener">https://www.jal.co.jp/jp/ja/jalcard/announce/travel_insuranc…</a></p><p class="ft"><a href="https://x.com/tabitobu/status/2126962903324713084" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="41" data-p="2126962903324713084"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li></ul>
+</section>
+<section class="picks" id="picks"><h2>值得单独看的帖子</h2><ul><li><a class="pt" href="https://x.com/songandyliu/status/2126641951239999806" target="_blank" rel="noopener">NeurIPS扩散模型教程</a><p>NeurIPS 2026（机器学习顶级会议）悉尼会场有一场教程，讲扩散模型的原理，以及怎样做出快速、可扩展的扩散语言模型。帖子附了会议页面链接，想入门扩散LLM可以去看。</p><span class="by"><img class="av" src="av/songandyliu.jpg" alt="" width="18" height="18" loading="lazy">Song Liu，赞 94</span><span class="vt" data-k="pick" data-i="1" data-p="2126641951239999806"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/_avichawla/status/2126972446658163129" target="_blank" rel="noopener">LMCache让KV缓存提速降本</a><p>帖子解释KV缓存只有前缀逐字节相同才能命中，阿里的数据显示10%的缓存块贡献了77%的命中。开源项目LMCache把缓存管理移到独立进程，并只重算跨文档的少量token，可接入vLLM、SGLang和TensorRT-LLM，在H200上跑Qwen3-235B时首token快14倍，做推理部署可以参考。</p><span class="by"><img class="av" src="av/_avichawla.jpg" alt="" width="18" height="18" loading="lazy">Avi Chawla，赞 11，含视频</span><span class="vt" data-k="pick" data-i="2" data-p="2126972446658163129"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/MoeDejavu/status/2126713152163451176" target="_blank" rel="noopener">AI怎样操作电脑和浏览器</a><p>一篇中文长文分析Computer Use和Browser Use（让AI直接操作电脑界面和网页）的实现原理。作者还分享了用AI Agent搭配CUA Driver和ego lite的实践，原文在作者博客。</p><span class="by"><img class="av" src="av/MoeDejavu.jpg" alt="" width="18" height="18" loading="lazy">Dejavu Moe，赞 261</span><span class="vt" data-k="pick" data-i="3" data-p="2126713152163451176"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/alacheng/status/2126684627289190648" target="_blank" rel="noopener">小模型在本地GPU上自我改进</a><p>开发者用thinkymachines的Inkling-2-Mini在本地GPU上做递归自我改进，不用外部教师模型和标注数据。10分钟跑4代后，数学题正确率从50%升到约70%，LiveCodeBench v6从约34%升到约41%，代码在GitHub，生成的模型放在Hugging Face。</p><span class="by"><img class="av" src="av/alacheng.jpg" alt="" width="18" height="18" loading="lazy">头雁，赞 13</span><span class="vt" data-k="pick" data-i="4" data-p="2126684627289190648"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/akira_papa_IT/status/2126811792169168974" target="_blank" rel="noopener">Google开源深度调研技能</a><p>Google在GitHub仓库google-gemini/demolab公开了做Gemini演示用的技能、提示词和脚本，其中有Deep Research（自动调查并写报告）技能。它只有5步流程，可以放进Claude Code、Codex、Cursor使用，也适合参照着自己写调研技能。</p><span class="by"><img class="av" src="av/akira_papa_IT.jpg" alt="" width="18" height="18" loading="lazy">あきらパパ，赞 547</span><span class="vt" data-k="pick" data-i="5" data-p="2126811792169168974"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/corndogjpn2/status/2126838910609498326" target="_blank" rel="noopener">Playwright改用CLI</a><p>有用户建议浏览器自动化用Playwright的命令行版本，它能生成不消耗token的脚本。做法是把当前浏览器的cookie导出成临时配置，让Playwright在里面操作，用完销毁。他还提到ego Lite应付不了日本网站“点浏览器返回就被登出”的问题，Playwright可以。</p><span class="by"><img class="av" src="av/corndogjpn2.jpg" alt="" width="18" height="18" loading="lazy">goDavi，赞 13</span><span class="vt" data-k="pick" data-i="6" data-p="2126838910609498326"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/akshay_pachaar/status/2126673279369003451" target="_blank" rel="noopener">MeMo：把知识训进小模型代替检索</a><p>MIT和新加坡国立大学的论文MeMo先用LLM把文档转成问答对，再微调一个小的记忆模型，查询时主模型把问题拆开去问它。在多跳问答测试上它胜过基于图的RAG，但新数据要重新训练，适合很少变动的知识，可以和普通检索搭配使用。</p><span class="by"><img class="av" src="av/akshay_pachaar.jpg" alt="" width="18" height="18" loading="lazy">Akshay，赞 417，含视频</span><span class="vt" data-k="pick" data-i="7" data-p="2126673279369003451"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/callmejie6/status/2126937524778270730" target="_blank" rel="noopener">循环Transformer入门博客</a><p>Hugging Face上的一篇博客从GLM-5.4和Inkling 2 Mini讲起，介绍Looped Transformer（反复使用同一组层的模型结构）。作者还用百万参数级的小模型从零做了验证实验，适合想弄懂这类结构的人。</p><span class="by"><img class="av" src="av/callmejie6.jpg" alt="" width="18" height="18" loading="lazy">Jie，赞 9，含视频</span><span class="vt" data-k="pick" data-i="8" data-p="2126937524778270730"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/light940/status/2126967401694539823" target="_blank" rel="noopener">分析agent好用要靠数据基础</a><p>一篇日文文章的作者放弃自建数据分析agent，改把分析用的MCP接成Claude.ai的连接器。他发现只能跑SQL只会得出很浅的结论，真正起作用的是事先定义好指标并预先汇总数据。</p><span class="by"><img class="av" src="av/light940.jpg" alt="" width="18" height="18" loading="lazy">高橋光，赞 7，含图</span><span class="vt" data-k="pick" data-i="9" data-p="2126967401694539823"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/satorunet/status/2126901838993899839" target="_blank" rel="noopener">FFFTP推出Mac版，支持SFTP</a><p>Windows上的老牌FTP软件FFFTP有了Mac版，开发者获得原作者曽田純许可，fork后为Mac重写，新增SFTP和SCP支持，界面保持原样。官网是ffftp-mac.github.io，问题要报到Mac版的Issues，开发者也在招募测试者。</p><span class="by"><img class="av" src="av/satorunet.png" alt="" width="18" height="18" loading="lazy">satoru.net，赞 1,013</span><span class="vt" data-k="pick" data-i="10" data-p="2126901838993899839"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li></ul></section>
+<footer><p>另有 143 条帖子没有收入摘要。</p>
+<p class="days">往期：<a href="2026-11-29-noon.html">11月29日午间</a><a href="2026-11-29-am.html">11月29日早间</a><a href="2026-11-28-pm.html">11月28日晚间</a><a href="2026-11-28-noon.html">11月28日午间</a><a href="2026-11-28-am.html">11月28日早间</a><a href="2026-11-27-pm.html">11月27日晚间</a><a href="2026-11-27-noon.html">11月27日午间</a><a href="2026-11-27-am.html">11月27日早间</a><a href="2026-11-26-pm.html">11月26日晚间</a><a href="2026-11-26-noon.html">11月26日午间</a><a href="2026-11-25-pm.html">11月25日晚间</a><a href="2026-11-25-noon.html">11月25日午间</a><a href="2026-11-25-am.html">11月25日早间</a><a href="2026-11-24-pm.html">11月24日晚间</a><a href="2026-11-24-noon.html">11月24日午间</a><a href="2026-11-24-am.html">11月24日早间</a><a href="2026-11-23-pm.html">11月23日晚间</a><a href="2026-11-23-noon.html">11月23日午间</a><a href="2026-11-23-am.html">11月23日早间</a><a href="2026-11-22-pm.html">11月22日晚间</a><a href="2026-11-22-noon.html">11月22日午间</a><a href="2026-11-22-am.html">11月22日早间</a><a href="2026-11-21-pm.html">11月21日晚间</a><a href="2026-11-21-noon.html">11月21日午间</a><a href="2026-11-21-am.html">11月21日早间</a><a href="2026-11-20-pm.html">11月20日晚间</a><a href="2026-11-20-noon.html">11月20日午间</a><a href="2026-11-20-am.html">11月20日早间</a><a href="2026-11-19-pm.html">11月19日晚间</a><a href="2026-11-19-noon.html">11月19日午间</a><a href="2026-11-19-am.html">11月19日早间</a><a href="2026-11-17-pm.html">11月17日晚间</a><a href="2026-11-17-noon.html">11月17日午间</a><a href="2026-11-17-am.html">11月17日早间</a><a href="2026-11-16-pm.html">11月16日晚间</a><a href="2026-11-16-noon.html">11月16日午间</a><a href="2026-11-16-am.html">11月16日早间</a><a href="2026-11-15-pm.html">11月15日晚间</a><a href="2026-11-15-noon.html">11月15日午间</a><a href="2026-11-15-am.html">11月15日早间</a><a href="2026-11-14-pm.html">11月14日晚间</a><a href="2026-11-14-am.html">11月14日早间</a><a href="2026-11-13-pm.html">11月13日晚间</a><a href="2026-11-13-am.html">11月13日早间</a><a href="2026-11-12-pm.html">11月12日晚间</a></p>
+</footer></main><script>
+(function () {
+  var ed = document.body.dataset.edition, url = 'https://x-vote.jiang.jp/vote';
+  document.querySelectorAll('.vt').forEach(function (box) {
+    var key = 'xv:' + ed + ':' + box.dataset.p;
+    var cur = localStorage.getItem(key) || 'none';
+    function show() {
+      box.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.v === cur ? 'true' : 'false'); });
+    }
+    show();
+    box.addEventListener('click', function (ev) {
+      var b = ev.target.closest('button');
+      if (!b) return;
+      var next = cur === b.dataset.v ? 'none' : b.dataset.v;
+      fetch(url, {method: 'POST', headers: {'Content-Type': 'text/plain'},
+                  body: JSON.stringify({edition: ed, kind: box.dataset.k, index: +box.dataset.i, vote: next})})
+        .then(function (r) {
+          if (!r.ok) throw new Error(r.status);
+          cur = next; localStorage.setItem(key, cur); box.classList.remove('err'); show();
+        })
+        .catch(function () { box.classList.add('err'); });
+    });
+  });
+})();
+</script></body></html>
