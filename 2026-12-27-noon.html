@@ -1,0 +1,567 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>X 时间线摘要 12月27日午间</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@700;900&display=swap">
+<style>
+:root{--bg:#fff;--ink:#000;--muted:#5c5c57;--soft:#efefe9;--hl:#FFE500;--focus:#000}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--ink:#ededE6;--muted:#a3a39b;--soft:#1f1f1c;--focus:#FFE500}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(1.1rem,4vw,2.5rem)}
+h1,h2,p,ul,ol{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+h1,h2,.rt,.pt{font-family:"Noto Sans SC","PingFang SC",sans-serif;font-weight:900;text-wrap:balance}
+
+.hero{background:var(--hl);color:#000;padding:clamp(1.6rem,4vw,3rem) 0 clamp(1.4rem,3vw,2.2rem)}
+.hero h1{font-size:clamp(2.1rem,5.4vw,3.7rem);line-height:1.1;letter-spacing:-.01em}
+.hero .sum{margin:.7rem 0 clamp(1.4rem,3vw,2.4rem);font-size:1rem;max-width:34em}
+.chart{margin:0 -.9rem}
+.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) 3.6rem;gap:0 1.6rem;align-items:end;padding:.6rem .9rem;border-radius:6px}
+.rt{font-weight:700;font-size:1.1rem;line-height:1.4;text-decoration:none;align-self:center}
+.strip{position:relative;height:40px;border-bottom:2px solid currentColor}
+.tk{position:absolute;bottom:0;width:3px;margin-left:-1.5px;background:currentColor;opacity:.34;border-radius:1.5px 1.5px 0 0}
+.tk.c{opacity:1}
+.tk:hover{opacity:1;width:7px;margin-left:-3.5px}
+.n{text-align:right;font-weight:700;font-size:.95rem;white-space:nowrap;align-self:end;line-height:1.2}
+.row:hover,.row:focus-within{background:#000;color:var(--hl)}
+.axis{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) 3.6rem;gap:0 1.6rem;padding:.35rem 0 0;font-size:.8rem}
+.axis div{position:relative;height:1.5em;grid-column:2}
+.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.axis span:first-child{transform:none}
+.axis span:last-child{transform:translateX(-100%)}
+.legend{margin-top:1.1rem;font-size:.86rem;max-width:44em}
+
+.topic{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:1.5rem 3.4rem;padding:2.8rem 0 3rem;border-top:2px solid var(--ink);scroll-margin-top:.5rem}
+.topic:first-child{border-top:0}
+.topic.solo{grid-template-columns:minmax(0,44rem)}
+.topic h2{font-size:1.6rem;line-height:1.32;letter-spacing:-.005em}
+.topic.lead h2{font-size:clamp(1.75rem,3.2vw,2.3rem);line-height:1.25}
+.topic .stat{color:var(--muted);font-size:.9rem;margin:.55rem 0 .9rem}
+.topic.lead .body{font-size:1.1rem;line-height:1.85}
+
+.lead{font-size:1.06rem}
+.tag{display:inline-block;vertical-align:.35em;margin-left:.6rem;padding:.05rem .55rem;border-radius:999px;background:var(--hl);color:#000;font-size:.8rem;font-weight:700;letter-spacing:0;line-height:1.6}
+.ctag{display:inline-block;vertical-align:.1em;margin-left:.45rem;padding:0 .45rem;border-radius:999px;background:#000;color:#FFE500;font-size:.72rem;font-weight:700;line-height:1.6}
+.row:hover .ctag,.row:focus-within .ctag{background:#FFE500;color:#000}
+.prev{font-size:.88rem;color:var(--muted);margin:-.45rem 0 .9rem}
+.prev a{color:inherit;text-underline-offset:.2em}
+.ongoing{border-top:2px solid var(--ink);padding:2.4rem 0 1.4rem}
+.ongoing h2{font-size:1.6rem;margin-bottom:1.2rem}
+.ongoing li{padding:.9rem 0;border-bottom:1px solid #dcdcd5}
+.ongoing b{font-size:1.05rem}
+.ongoing p{font-size:.97rem;margin-top:.25rem}
+.ongoing .prev{margin:.35rem 0 0}
+.pts{margin:1.1rem 0 0;border-top:1px solid #dcdcd5}
+.pts div{display:grid;grid-template-columns:5.4em minmax(0,1fr);gap:0 1rem;padding:.65rem 0;border-bottom:1px solid #dcdcd5}
+.pts dt{font-weight:700;font-size:.92rem;line-height:1.75}
+.pts dd{margin:0;font-size:.97rem;line-height:1.75}
+.from{color:var(--muted);font-size:.8rem;margin-left:.35em;display:inline-block}
+@media (prefers-color-scheme:dark){.pts,.pts div{border-color:#33332f}}
+@media (max-width:560px){.pts div{grid-template-columns:1fr;gap:.15rem 0}}
+.web{margin-top:.9rem;font-size:.82rem;line-height:1.6;color:var(--muted)}
+.web a{text-underline-offset:.2em}
+.av{border-radius:50%;flex:none;display:block;object-fit:cover;background:var(--soft)}
+.av.none{display:grid;place-items:center;font-size:.6rem;font-weight:700;color:var(--muted)}
+.by{display:inline-flex;align-items:center;gap:.4rem;font-size:.82rem;line-height:1.4;color:var(--muted);text-decoration:none}
+a.by:hover{color:var(--ink);text-decoration:underline;text-underline-offset:.2em}
+.voices{padding-top:.45rem}
+.voices li+li{margin-top:1.25rem}
+.voices p{font-size:.97rem;line-height:1.75}
+.voices .by{margin-top:.35rem}
+.src{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;align-items:center;font-size:.82rem;color:var(--muted);margin-top:1.3rem}
+
+.sec{border-top:2px solid var(--ink);padding:2.6rem 0 1.4rem}
+.sec:first-child{border-top:0}
+.sh{font-size:2rem;line-height:1.2;margin-bottom:.2rem}
+.sec .topic{border-top:1px solid #dcdcd5;padding:2.2rem 0 2.4rem}
+.sec .sh + .topic{border-top:0;padding-top:1.2rem}
+.topic h3{font-size:1.5rem;line-height:1.32;margin:0;text-wrap:balance;font-family:"Noto Sans SC","PingFang SC",sans-serif;font-weight:900}
+.smalls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 3.4rem;margin-top:.8rem;border-top:1px solid #dcdcd5}
+.smalls li{padding:.8rem 0;border-bottom:1px solid #ececE6;scroll-margin-top:.5rem}
+.smalls b{font-weight:700;font-size:1.02rem}
+.smalls p{font-size:.97rem;line-height:1.7;margin-top:.15rem}
+.smalls .prev{margin:.3rem 0 0}
+.smalls .bys{display:flex;flex-wrap:wrap;gap:.2rem 1rem;margin-top:.3rem}
+.smalls .tag{vertical-align:.1em;font-size:.72rem}
+@media (max-width:760px){.smalls{grid-template-columns:1fr}.sh{font-size:1.6rem}.topic h3{font-size:1.3rem}}
+.tweets{columns:2;column-gap:1.6rem;margin-top:1.4rem}
+.tw{border:1px solid #dcdcd5;border-radius:12px;padding:.85rem 1rem .7rem;scroll-margin-top:.5rem;break-inside:avoid;margin-bottom:1.1rem}
+
+.tw .prev{margin:.55rem 0 0;font-size:.84rem}
+.tw .hd{display:flex;align-items:center;gap:.6rem;font-size:.84rem;line-height:1.45;color:var(--muted)}
+.tw .hd b{color:var(--ink);font-weight:700;font-size:.92rem}
+.tw .tx{white-space:pre-wrap;word-break:break-word;font-size:.96rem;line-height:1.7;margin-top:.55rem;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:7;overflow:hidden}
+.tw .tx a,.tw .q a{color:#1d4ed8;text-decoration:none}
+.tw .q{margin-top:.6rem;padding:.55rem .75rem;border-radius:8px;background:var(--soft);font-size:.88rem;line-height:1.6}
+.tw .q span{color:var(--muted)}
+.tw .q p{white-space:pre-wrap;word-break:break-word;margin-top:.2rem;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.tw .mw{position:relative;display:block;margin-top:.6rem}
+.tw img.m{display:block;width:100%;height:170px;object-fit:cover;border-radius:8px;background:var(--soft)}
+.tw .mk{position:absolute;left:.5rem;bottom:.5rem;padding:.05rem .5rem;border-radius:999px;background:rgba(0,0,0,.7);color:#fff;font-size:.75rem}
+.tw .ft{margin-top:.45rem;font-size:.8rem}
+.tw .ft a{color:var(--muted);text-underline-offset:.2em}
+@media (prefers-color-scheme:dark){.tw{border-color:#33332f}.tw .tx a,.tw .q a{color:#8ab4ff}}
+@media (max-width:760px){.tweets{columns:1}}
+.vt{display:inline-flex;gap:.3rem;margin-left:.7rem;vertical-align:middle}
+.vt button{font:inherit;font-size:.8rem;line-height:1;padding:.28rem .5rem;border:1px solid #dcdcd5;border-radius:999px;background:transparent;cursor:pointer;opacity:.55}
+.vt button:hover{opacity:1}
+.vt button[aria-pressed="true"]{background:var(--hl);border-color:#000;opacity:1}
+.vt.err button{border-color:#c62828}
+.vt button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.briefs{border-top:2px solid var(--ink);padding:2.8rem 0 1rem}
+.briefs h2{font-size:1.6rem;margin-bottom:1.4rem}
+.bgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem 3.4rem;align-items:start}
+.briefs h3{font-size:1.05rem;font-weight:700;margin:0 0 .3rem;padding-bottom:.35rem;border-bottom:1px solid #dcdcd5}
+.briefs li{padding:.6rem 0;border-bottom:1px solid #ececE6}
+.briefs li p{font-size:.97rem;line-height:1.7}
+.briefs .bys{display:flex;flex-wrap:wrap;gap:.2rem 1rem;margin-top:.2rem}
+.briefs li p b{font-weight:700}
+@media (max-width:760px){.bgrid{grid-template-columns:1fr}}
+.picks{border-top:2px solid var(--ink);padding:2.8rem 0 1rem}
+.picks h2{font-size:1.6rem;margin-bottom:1.9rem}
+.picks ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.2rem 3.4rem}
+.pt{font-weight:700;font-size:1.12rem;line-height:1.5;text-decoration:none;background:linear-gradient(transparent 60%,var(--hl) 60%);padding:0 .12em;margin:0 -.12em}
+.pt:hover{background:var(--hl)}
+.picks p{font-size:.97rem;line-height:1.75;margin-top:.45rem}
+.picks .by{margin-top:.45rem}
+
+footer{color:var(--muted);font-size:.9rem;padding:2.5rem 0 4.5rem;border-top:2px solid var(--ink);margin-top:2.5rem}
+footer .days a{margin-right:1.1rem}
+@media (prefers-color-scheme:dark){.pt{background:none;text-decoration:underline;text-decoration-color:var(--hl);text-decoration-thickness:3px;text-underline-offset:.25em}.pt:hover{background:var(--hl);color:#000}}
+@media (max-width:760px){
+body{font-size:16px}
+.row{grid-template-columns:minmax(0,1fr) auto;gap:.35rem 1rem;padding:.7rem .9rem}
+.rt{grid-column:1}.n{grid-column:2;grid-row:1;align-self:start;padding-top:.15rem}.strip{grid-column:1/-1;height:34px}
+.axis{grid-template-columns:1fr}.axis div{grid-column:1}
+.topic,.topic.solo{grid-template-columns:1fr;gap:1.4rem;padding:2.2rem 0 2.4rem}
+.topic h2{font-size:1.38rem}.topic.lead h2{font-size:1.6rem}
+.picks ul{grid-template-columns:1fr;gap:1.8rem}
+}
+</style></head>
+<body data-edition="2026-12-27-noon"><header class="hero"><div class="wrap">
+<h1>12月27日 星期日 午间</h1>
+<p class="sum">从“为你推荐”读了 229 条帖子，整理成 72 件事，另有 16 条值得单独看。</p>
+<ol class="chart"><li class="row"><a class="rt" href="#t26">有用户称神乐坂一套降约4000万，现挂1.678亿<span class="ctag">后续</span></a><div class="strip"><a class="tk c" style="left:74.15%;height:19px" href="https://x.com/YH126c2b/status/2136957175121813533" target="_blank" rel="noopener" title="R3 07:47，赞 43"></a><a class="tk c" style="left:77.31%;height:19px" href="https://x.com/soramame_kusa/status/2136968638049775772" target="_blank" rel="noopener" title="そらまめ 08:33，赞 33"></a><a class="tk c" style="left:88.27%;height:19px" href="https://x.com/ikehatakun/status/2137008347576672545" target="_blank" rel="noopener" title="いけはたくん 11:11，赞 32"></a><a class="tk c" style="left:81.65%;height:18px" href="https://x.com/shirokumalax/status/2136984346771005710" target="_blank" rel="noopener" title="シロくま 09:35，赞 26"></a><a class="tk c" style="left:86.23%;height:17px" href="https://x.com/NANA7TEN10/status/2137000939563413663" target="_blank" rel="noopener" title="ななまる 10:41，赞 22"></a><a class="tk c" style="left:76.75%;height:17px" href="https://x.com/NANA7TEN10/status/2136966577031688432" target="_blank" rel="noopener" title="ななまる 08:25，赞 18"></a><a class="tk" style="left:76.62%;height:17px" href="https://x.com/2oku_rascal/status/2136966127238672393" target="_blank" rel="noopener" title="あずき 08:23，赞 18"></a><a class="tk" style="left:87.65%;height:16px" href="https://x.com/MoM14777059/status/2137006075295715341" target="_blank" rel="noopener" title="d 11:02，赞 13"></a><a class="tk" style="left:15.96%;height:16px" href="https://x.com/essaysinidlenes/status/2136746292269240763" target="_blank" rel="noopener" title="徒然w 17:49，赞 12"></a><a class="tk" style="left:75.37%;height:15px" href="https://x.com/harumiraisan/status/2136961581494014355" target="_blank" rel="noopener" title="割安マンション厳選便 08:05，赞 11"></a><a class="tk" style="left:77.54%;height:15px" href="https://x.com/O11JwP6YBb75210/status/2136969453275623574" target="_blank" rel="noopener" title="骨 08:36，赞 10"></a><a class="tk c" style="left:73.21%;height:14px" href="https://x.com/YH126c2b/status/2136953760849289219" target="_blank" rel="noopener" title="R3 07:34，赞 7"></a><a class="tk" style="left:84.94%;height:14px" href="https://x.com/nthdistrict/status/2136996275774181776" target="_blank" rel="noopener" title="トリノミアル 10:23，赞 7"></a><a class="tk" style="left:85.27%;height:14px" href="https://x.com/nthdistrict/status/2136997472992149892" target="_blank" rel="noopener" title="トリノミアル 10:27，赞 6"></a><a class="tk" style="left:85.79%;height:13px" href="https://x.com/WhereMyHouseJP/status/2136999339662909750" target="_blank" rel="noopener" title="東京23区マンション割安速報 10:35，赞 4"></a><a class="tk" style="left:90.84%;height:11px" href="https://x.com/harumiraisan/status/2137017654535954493" target="_blank" rel="noopener" title="割安マンション厳選便 11:48，赞 2"></a><a class="tk" style="left:91.49%;height:10px" href="https://x.com/new_mthouse/status/2137020021654352351" target="_blank" rel="noopener" title="エムティーハウス 11:57，赞 1"></a><a class="tk" style="left:89.96%;height:10px" href="https://x.com/WhereMyHouseJP/status/2137014444794490904" target="_blank" rel="noopener" title="東京23区マンション割安速報 11:35，赞 1"></a></div><span class="n">18 条</span></li><li class="row"><a class="rt" href="#t27">Apple新年促销可叠加乐天返点4.5%，元旦截止登记<span class="ctag">后续</span></a><div class="strip"><a class="tk c" style="left:83.58%;height:23px" href="https://x.com/IkuraTokyo/status/2136991325379777005" target="_blank" rel="noopener" title="いくら 10:03，赞 124"></a><a class="tk c" style="left:74.80%;height:22px" href="https://x.com/MURA_mal/status/2136959519653863610" target="_blank" rel="noopener" title="MURA 07:57，赞 116"></a><a class="tk c" style="left:90.51%;height:22px" href="https://x.com/Rabbidayonn/status/2137016458597302622" target="_blank" rel="noopener" title="らび金融 11:43，赞 109"></a><a class="tk c" style="left:75.66%;height:21px" href="https://x.com/yuusan_HomeLove/status/2136962650139685333" target="_blank" rel="noopener" title="ゆーさん 08:09，赞 77"></a><a class="tk c" style="left:45.84%;height:19px" href="https://x.com/ACCN/status/2136854588108206467" target="_blank" rel="noopener" title="ACCN 01:00，赞 39"></a><a class="tk c" style="left:66.11%;height:19px" href="https://x.com/GQJAPAN/status/2136928036775985346" target="_blank" rel="noopener" title="GQ JAPAN 05:52，赞 32"></a></div><span class="n">6 条</span></li></ol>
+<div class="axis"><div><span style="left:0%">14 时</span><span style="left:25%">20 时</span><span style="left:50%">2 时</span><span style="left:75%">8 时</span><span style="left:100%">14 时</span></div></div><p class="legend">讨论最多的几件事。每根竖线是一条帖子：位置是发帖时间，越高表示点赞越多，颜色深的写进了摘要。点竖线可以打开那条帖子。</p>
+</div></header><main class="wrap">
+<section class="sec"><h2 class="sh">AI 和大模型</h2>
+<ul class="smalls"><li id="t1"><b>Codex第二次重置已到账，第三次预计28日上午</b><span class="tag">后续</span><p>OpenAI 负责 Codex（AI 编程工具）的 Tibo Sottiaux 预告了第三次用量重置，时间是日本时间 28 日上午 9 点前。第二次重置 27 日早上开始，Plus 用户卡到 10 点 20 分左右才到账，不少 Business 用户说自己没有收到。有用户称感觉 ChatGPT 现在每天都在重置，可以放开用。同在节日期间，ChatGPT 和 Codex 从 23 日起能生成立体声的音效、环境音、器乐和语音，付费套餐都能用。</p><p class="prev">之前的报道：<a href="2026-12-26-pm.html#t1">12月26日晚间“Codex 圣诞重置用量，第二次在 27 日 9 点前”</a></p><div class="bys"><a class="by" href="https://x.com/MichaelGannotti/status/2136785059046998425" target="_blank" rel="noopener" title="@MichaelGannotti"><img class="av" src="av/MichaelGannotti.jpg" alt="" width="18" height="18" loading="lazy">Mike Gannotti</a><a class="by" href="https://x.com/vintersn0w/status/2137016553422147991" target="_blank" rel="noopener" title="@vintersn0w"><img class="av" src="av/vintersn0w.jpg" alt="" width="18" height="18" loading="lazy">ゔぃんた</a><span class="vt" data-k="story" data-i="1" data-p="2136785059046998425"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></div></li></ul>
+<ul class="tweets"><li class="tw" id="t3"><div class="hd"><img class="av" src="av/Touno_Yuzuru.jpg" alt="" width="36" height="36" loading="lazy"><div><b>灯野ユヅル</b> <span>@Touno_Yuzuru</span><br><span>12月27日 08:05，赞 1,492</span></div></div><p class="tx">信じられん。4時間近くGoogle様の規約を調べているけど、マジで2月以降AIで繋いだら規約違反にならない可能性がないレベルでグレーゾーンの広い規約になる。合理的に考えて、Gアカウントを捨ててもいいよって思わない限りは、サービスを使えない、Gドライブね。</p><p class="ft"><a href="https://x.com/Touno_Yuzuru/status/2136961713027305533" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="3" data-p="2136961713027305533"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t15"><div class="hd"><img class="av" src="av/nikkei.jpg" alt="" width="36" height="36" loading="lazy"><div><b>日本経済新聞 電子版</b> <span>@nikkei</span><br><span>12月27日 09:11，赞 992</span></div></div><p class="tx">チームみらい、AI文字起こしで「国会超速報」　審議内容を迅速に公開
+<a href="https://www.nikkei.com/article/DGXZQOUA212IT0R21C26A2000000/?n_cid=SNSTW001&amp;n_tw=1798330213" target="_blank" rel="noopener">https://www.nikkei.com/article/DGXZQOUA212IT0R21C26A2000000/…</a></p><p class="ft"><a href="https://x.com/nikkei/status/2136978309690859743" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="15" data-p="2136978309690859743"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t9"><div class="hd"><img class="av" src="av/alexmichael.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Alex</b> <span>@alexmichael</span><br><span>12月26日 15:20，赞 507</span></div></div><p class="tx">The most used AI models on OpenRouter in the last 30 days, by tokens</p><a class="mw" href="https://x.com/alexmichael/status/2136708606456205566" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HacdGwpWkAAp0NQ.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/alexmichael/status/2136708606456205566" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="9" data-p="2136708606456205566"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t13"><div class="hd"><img class="av" src="av/cu30rry_.jpg" alt="" width="36" height="36" loading="lazy"><div><b>kaito</b> <span>@cu30rry_</span><br><span>12月26日 20:30，赞 248</span></div></div><p class="tx">2027年はこうなる：
+
+- アーキテクチャによるハーネスが主流となる
+- AGENTS.md すら不要になる
+- Entire のスコアベースな PR の思想が各フェーズで Eval として取り入れられる
+- コードレビューはもちろんなくなり、main に直接 push する機会も増える
+- TanStack Source のような新たな Forge が GitHub への乗り換えを加速させる
+- アーキテクチャで機械的な検証・e2e によるランタイム検証・最終ゲートにCI を置き、マージ・main の pushを自動化
+- Bot や自分たちのエージ…</p><div class="q"><b>Pontus Abrahamsson</b> <span>@pontusab</span><p>looking forward to 2027:
+
+- no more code reviews
+- no more PRs
+- no more IDEs
+- invisible CI
+- self-maintaining codebases
+- self-healing production</p></div><p class="ft"><a href="https://x.com/cu30rry_/status/2136786611576660045" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="13" data-p="2136786611576660045"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t7"><div class="hd"><img class="av" src="av/Intelligence_ai.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Intelligence</b> <span>@Intelligence_ai</span><br><span>12月26日 07:26，赞 211</span></div></div><p class="tx">Hy4.1 flash by @TencentHunyuan is top 5 among open-weight models for 3D Design, running 58.5× cheaper and 12.8× faster than Kimi K3.1 Pro (ranked #2).
+
+At #5, Hy4.1 flash jumps 38 overall ranks past Hy4 flash to land ahead of Kimi K3 by @Kimi_Moonshot, Mistral 5 Flash by @Mistral…</p><a class="mw" href="https://x.com/Intelligence_ai/status/2136589450541154802" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HaabrobbkAA39iK.jpg" alt="" loading="lazy"></a><p class="prev">之前的报道：<a href="2026-12-24-pm.html#t1">12月24日晚间“腾讯开放Hy4.1 Flash，单任务约0.06美元”</a></p><p class="ft"><a href="https://x.com/Intelligence_ai/status/2136589450541154802" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="7" data-p="2136589450541154802"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t10"><div class="hd"><img class="av" src="av/YouJiacheng.jpg" alt="" width="36" height="36" loading="lazy"><div><b>You Jiacheng</b> <span>@YouJiacheng</span><br><span>12月27日 04:34，赞 135</span></div></div><p class="tx">太6了，我在Antigravity里问Neon一个问题，Neon幻觉了。但Codex里的Astra观测到我问了问题，直接在message board里提醒了Neon。</p><a class="mw" href="https://x.com/YouJiacheng/status/2136908479164228004" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HafSISzbcAAX_6V.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/YouJiacheng/status/2136908479164228004" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="10" data-p="2136908479164228004"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t8"><div class="hd"><img class="av" src="av/stats_feed.jpg" alt="" width="36" height="36" loading="lazy"><div><b>World of Statistics</b> <span>@stats_feed</span><br><span>12月27日 03:02，赞 79</span></div></div><p class="tx">Peak AI model training compute by lab, 2017–2026 (FLOP, log scale).
+
+In 9 years, frontier training compute grew more than 100,000×, from Google DeepMind’s 6.6×10²¹ FLOP in 2017 to OpenAI’s 9.4×10²⁶ (GPT-6 Astra) and xAI’s 5.0×10²⁶ (Grok 4) in 2026.
+
+Source: Epoch AI Notable AI Mo…</p><a class="mw" href="https://x.com/stats_feed/status/2136885438291878352" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/amplify_video_thumb/2136885401981726721/img/VsiLkS6fFR4AtLLM.jpg" alt="" loading="lazy"><span class="mk">视频</span></a><p class="ft"><a href="https://x.com/stats_feed/status/2136885438291878352" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="8" data-p="2136885438291878352"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t6"><div class="hd"><img class="av" src="av/gaijineers.jpg" alt="" width="36" height="36" loading="lazy"><div><b>gaijineers</b> <span>@gaijineers</span><br><span>12月27日 10:04，赞 33</span></div></div><p class="tx">この中だとO社よりもA社よりも年収が一番高出せるのがC社のFDEですね
+
+実際O社のオファーを断ってC社にジョインした話も聞いてます</p><div class="q"><b>gaijineers</b> <span>@gaijineers</span><p>日本の外資FDE求人。シニアレベルでベースのみで年収4000万円のポジションもいくつかあります
+
+1. OpenAI <a href="https://jobs.ashbyhq.com/openai/77a73c98-cdc9-4cc2-9cf8-ec49ef952856" target="_blank" rel="noopener">https://jobs.ashbyhq.com/openai/77a73c98-cdc9-4cc2-9cf8-ec49…</a>
+2. Anthropic <a href="https://job-boards." target="_blank" rel="noopener">https://job-boards.</a></p></div><p class="prev">之前的报道：<a href="2026-12-23-am.html#t1">12月23日早间“外资抢驻场工程师，Cohere和OpenAI在日新招人”</a></p><p class="ft"><a href="https://x.com/gaijineers/status/2136991502245257705" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="6" data-p="2136991502245257705"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t5"><div class="hd"><img class="av" src="av/mamoruk.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Mamoru B Komachi</b> <span>@mamoruk</span><br><span>12月27日 08:45，赞 8</span></div></div><p class="tx">Claude Duet に全部のタスク管理を集約しているのだが、金曜5時にリセットされるサイクルで日曜5時の段階で $400 ぶん使っているので、先週は1日 $100 だと思ったら1日 $200 のようだ（汗）モデルを Opus 5.5 → Opus 5.6 に変えたせいだろうか？ あと Opus 5.6 より 5.5 のほうがいいような……</p><p class="prev">之前的报道：<a href="2026-12-20-pm.html#t3">12月20日晚间“有用户称Claude Duet两天花掉50美元”</a></p><p class="ft"><a href="https://x.com/mamoruk/status/2136971792946512314" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="5" data-p="2136971792946512314"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t12"><div class="hd"><img class="av" src="av/longjie0723.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Ron Tajima</b> <span>@longjie0723</span><br><span>12月27日 11:46，赞 7</span></div></div><p class="tx">Claudeの3D CAD能力の高さに震えている。コードに続いて機械設計も確実に自分でやるより早くて優秀。</p><p class="ft"><a href="https://x.com/longjie0723/status/2137017206731063526" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="12" data-p="2137017206731063526"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t4"><div class="hd"><img class="av" src="av/CristiVlad25.jpg" alt="" width="36" height="36" loading="lazy"><div><b>@CristiVlad25</b> <span>@CristiVlad25</span><br><span>12月27日 00:32，赞 4</span></div></div><p class="tx">Anthropic&#x27;s Model 7 escapes 36% of the time.</p><a class="mw" href="https://x.com/CristiVlad25/status/2136847682031251520" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/Haebo01XgAAiQ-w.jpg" alt="" loading="lazy"><span class="mk">视频</span></a><p class="ft"><a href="https://x.com/CristiVlad25/status/2136847682031251520" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="4" data-p="2136847682031251520"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t2"><div class="hd"><img class="av" src="av/MichaelGannotti.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Mike Gannotti</b> <span>@MichaelGannotti</span><br><span>12月26日 20:57，赞 3</span></div></div><p class="tx">Folks working on Gemini getting with the holidays reset spirit</p><div class="q"><b>Varun Mohan</b> <span>@_mohansolo</span><p>Santa is in town with gifts, resetting Gemini quota on Antigravity🎅
+
+We’ve changed the reset system so your weekly refresh time is unchanged. So if your quota w</p></div><p class="ft"><a href="https://x.com/MichaelGannotti/status/2136793412816994450" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="2" data-p="2136793412816994450"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t11"><div class="hd"><img class="av" src="av/_hito_.jpg" alt="" width="36" height="36" loading="lazy"><div><b>hito</b> <span>@_hito_</span><br><span>12月27日 13:05，赞 3</span></div></div><p class="tx">そしてこの意味では、Claude Opus 5.6、テクニシャンとしては大変に強いんだけど、エンジニアリングをやろうとするといまいちANT流以外の他の方法論が使えなくてアレ（これドッグフーディングの不足かもしれないなー、OpusをANTはちゃんと使っているのだろうか）</p><p class="ft"><a href="https://x.com/_hito_/status/2137037077829374190" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="11" data-p="2137037077829374190"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t14"><div class="hd"><img class="av" src="av/hashim_far.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Hashim</b> <span>@hashim_far</span><br><span>12月27日 12:04，赞 1</span></div></div><p class="tx">Almost every company I have talked to is building their own internal AIOps center, where anyone on the team builds the agents and they get hosted there for everyone in the company to use. Pretty cool.</p><p class="ft"><a href="https://x.com/hashim_far/status/2137021664160555052" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="14" data-p="2137021664160555052"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li></ul>
+</section>
+<section class="sec"><h2 class="sh">开发和工具</h2>
+<ul class="smalls"><li id="t16"><b>博主称改装M4 Mac mini可追平M3 Ultra</b><p>硬件博主 Jeff Geerling 晒出跑分，称基础款 M4 Mac mini 升级后，Metal（苹果的图形和计算接口）计算成绩追平了 M3 Ultra。这次升级花了约 1300 美元，帖子正文没有写具体加了什么硬件。他还说，AMD 的 RX 9070 XT 显卡接在 M4 Mac mini 上已经能镜像显示画面，但画面还没有用显卡渲染，Nvidia 3060 在 Arm 版 macOS 上目前只能做计算。他 24 日刚公开了自己用 AI 辅助写的 AMD 显卡驱动 Windfall，这类改装没有苹果的官方支持。</p><div class="bys"><a class="by" href="https://x.com/geerlingguy/status/2137013344825729089" target="_blank" rel="noopener" title="@geerlingguy"><img class="av" src="av/geerlingguy.jpg" alt="" width="18" height="18" loading="lazy">Jeff Geerling 11:30</a><a class="by" href="https://x.com/geerlingguy/status/2136970923089736160" target="_blank" rel="noopener" title="@geerlingguy"><img class="av" src="av/geerlingguy.jpg" alt="" width="18" height="18" loading="lazy">Jeff Geerling 08:42</a><span class="vt" data-k="story" data-i="16" data-p="2137013344825729089"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></div></li></ul>
+<ul class="tweets"><li class="tw" id="t18"><div class="hd"><img class="av" src="av/github.jpg" alt="" width="36" height="36" loading="lazy"><div><b>GitHub</b> <span>@github</span><br><span>12月27日 05:50，赞 304</span></div></div><p class="tx">The GitHub Security Bug Bounty program turns 12, and 2026 was one of its busiest years.
+
+Researchers sent in more than 4,100 submissions, more than double all of 2025, driven in part by AI-assisted research. We awarded $967,280 in bounties.
+
+Our advice to researchers is to use wh…</p><p class="ft"><a href="https://x.com/github/status/2136927535631900793" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="18" data-p="2136927535631900793"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t22"><div class="hd"><img class="av" src="av/lispm_ai.jpg" alt="" width="36" height="36" loading="lazy"><div><b>LispM</b> <span>@lispm_ai</span><br><span>12月26日 17:30，赞 149</span></div></div><p class="tx">Emacs试图做所有的事情，而Vi只想做好一件事情，于是在半个世纪的editor war中，Emacs和Vi的激烈碰撞，本质上其实是lisp machine和unix两种哲学的激烈碰撞。
+
+而50年后，时间又拉回了原点，AI纪元开始，人们再次需要AI harness能够操作所有的事情，把控所有的细节，因此lisp machine式架构是AI时代必然的复兴，所有的harness在足够完备之后，他们都必然走向lisp machine的同构。
+
+而Emacs已经为此准备了整整50年。</p><div class="q"><b>灰狐</b> <span>@huihoo</span><p>编辑器两大常青树：Vi 和 EMACS，都 50 岁了。
+
+最初的 EMACS 由 Guy Steele 和 Richard Stallman 于 1976 年在 MIT AI 实验室开发，本是为 TECO 编辑器整理的一套统一“编辑器宏”（Editor MACroS）。后来 Stallman 在 1984–1985 </p></div><p class="ft"><a href="https://x.com/lispm_ai/status/2136741367883989410" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="22" data-p="2136741367883989410"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t17"><div class="hd"><img class="av" src="av/libukai.jpg" alt="" width="36" height="36" loading="lazy"><div><b>李不凯</b> <span>@libukai</span><br><span>12月27日 01:02，赞 60</span></div></div><p class="tx">看看 OPPO-Pad-Mini-macOS-Release v0.5.3 版本的更新说明有多长，就知道这次的更新有多给力，✊
+
+第一时间刷完实测之后，我想把新版本称之为该项目从实验性跨向实用性的里程碑版本。
+
+对我个人而言，本次最贴心的更新是支持了分辨率 2.5x 放大，大界面和大字体对我这样的老年人更友好了。
+
+同时，修复了 60 Hz / 90 Hz / 144 Hz 下画面帧率不稳或偏低的问题，屏幕亮度不再偶发闪烁。
+
+其次，音频效果得到了翻天覆地的改善，昨天做内测的时候我就已经惊为天人了。
+
+主要注意的是，配置过程中需要 AI 辅助去 Andr…</p><a class="mw" href="https://x.com/libukai/status/2136855210786226469" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HaeXCSVacAAY0yE.jpg" alt="" loading="lazy"></a><p class="prev">之前的报道：<a href="2026-12-23-am.html#t20">12月23日早间“有用户称给OPPO Pad Mini平板装上macOS”</a></p><p class="ft"><a href="https://x.com/libukai/status/2136855210786226469" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="17" data-p="2136855210786226469"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t19"><div class="hd"><img class="av" src="av/business.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Bloomberg</b> <span>@business</span><br><span>12月27日 12:48，赞 37</span></div></div><p class="tx">Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China, with one company losing several million yuan, Caixin reported Saturday, citing industry sources <a href="https://www.bloomberg.com/news/articles/2026-12-27/china-payment-a" target="_blank" rel="noopener">https://www.bloomberg.com/news/articles/2026-12-27/china-pay…</a>…</p><p class="ft"><a href="https://x.com/business/status/2137032739995996593" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="19" data-p="2137032739995996593"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t21"><div class="hd"><img class="av" src="av/MichaelGannotti.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Mike Gannotti</b> <span>@MichaelGannotti</span><br><span>12月27日 01:25，赞 3</span></div></div><p class="tx"><a href="https://x.com/i/article/2136860574600310784" target="_blank" rel="noopener">https://x.com/i/article/2136860574600310784</a></p><p class="ft"><a href="https://x.com/MichaelGannotti/status/2136860890297180627" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="21" data-p="2136860890297180627"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t20"><div class="hd"><img class="av" src="av/juminoz.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Jack Vinijtrongjit</b> <span>@juminoz</span><br><span>12月27日 11:32，赞 2</span></div></div><p class="tx">This release was to address a challenge from LinkedIn.
+
+Keep them coming and we might have a perfect fork by the new year!</p><div class="q"><b>Jack Vinijtrongjit</b> <span>@juminoz</span><p>A dev asked how our Unreal Engine 5.9 thermal governor actually behaves when real phones heat up and cool down — because players don&#x27;t see milliseconds, they se</p></div><p class="ft"><a href="https://x.com/juminoz/status/2137013659285242198" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="20" data-p="2137013659285242198"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li></ul>
+</section>
+<section class="sec"><h2 class="sh">游戏</h2>
+<ul class="tweets"><li class="tw" id="t23"><div class="hd"><img class="av" src="av/Pirat_Nation.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Pirat_Nation</b> <span>@Pirat_Nation</span><br><span>12月27日 09:03，赞 3,865</span></div></div><p class="tx">A jailbroken PlayStation 5 running Windows 11 has matched the desktop RTX 4060 in a Geekbench 7 Vulkan test.
+
+The PS5 scored 101,048 points, just 0.6% behind the RTX 4060’s average score of 101,679.
+
+The test also showed:
+
+&gt; PS5 Pro CPU: 1,134 single-core and 8,472 multi-core.
+&gt; …</p><a class="mw" href="https://x.com/Pirat_Nation/status/2136976101612417035" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HaePIY7W8AILCXs.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/Pirat_Nation/status/2136976101612417035" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="23" data-p="2136976101612417035"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t24"><div class="hd"><img class="av" src="av/NintendoAmerica.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Nintendo of America</b> <span>@NintendoAmerica</span><br><span>12月27日 02:00，赞 3,600</span></div></div><p class="tx">Welcome to Nintendo Land!
+
+🎵 Songs available now on #NintendoMusic: <a href="https://ninten.do/6013xw36B" target="_blank" rel="noopener">https://ninten.do/6013xw36B</a></p><a class="mw" href="https://x.com/NintendoAmerica/status/2136869653024497670" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HacIYwbW0AAlRIi.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/NintendoAmerica/status/2136869653024497670" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="24" data-p="2136869653024497670"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t25"><div class="hd"><img class="av" src="av/kzdagoof.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Kevin Z</b> <span>@kzdagoof</span><br><span>12月27日 09:32，赞 339</span></div></div><p class="tx">Japanese vibe coders are just creative on a different level huh</p><div class="q"><b>おおえび🦐</b> <span>@oab10don</span><p>【一発勝負】新作「一撃ハンバーガー」公開しました🍔🏹
+
+投げられるのは一回だけ。その一投で「10万円のハンバーガー」を作れますか？
+<a href="https://ichigeki-hamburger.pages.dev/" target="_blank" rel="noopener">https://ichigeki-hamburger.pages.dev/</a>
+
+1. 長押しして構える
+2. 狙った方向へシュッとはじく
+3. 流れる具材を串で一気に貫く
+
+具材とど真ん中で</p></div><p class="ft"><a href="https://x.com/kzdagoof/status/2136983552978006301" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="25" data-p="2136983552978006301"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li></ul>
+</section>
+<section class="sec"><h2 class="sh">钱和房产</h2>
+<article class="topic" id="t26"><div><h3>有用户称神乐坂一套降约4000万，现挂1.678亿<span class="tag">后续</span></h3><p class="stat">18 条帖子，合计浏览 11.2 万次<span class="vt" data-k="story" data-i="26" data-p="2137017654535954493"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p><p class="prev">之前的报道：<a href="2026-12-27-am.html#t30">12月27日早间“有用户称豊海塔楼一套降3000万，现挂1.48亿”</a></p><p class="body lead">有用户称，新宿区的プラウド神楽坂マークス（公寓名）3 楼一套 80 平方米的 2LDK，从 2.08 亿日元分六次降到 1.678 亿，降幅约两成。中介网站上现在的挂牌价也是 1.678 亿，25 日刚更新。另有用户称，浅草桥站旁一套 33 平方米的 1LDK 从 7490 万降到 5990 万，也降了两成。这一期还有晴海、丰洲、品川、麻布十番和滨松町的房源，信息来自个人账号、中介账号和中介网站。</p><dl class="pts"><div><dt>神乐坂</dt><dd>这套是朝东和朝北的边角房，2018 年 7 月建成，离牛込神楽坂站步行 3 分钟。管理费和修缮金每月合计约 4.8 万日元，现在还有人住，交房时间要商量。 <span class="from">ノムコム</span></dd></div><div><dt>浅草桥</dt><dd>这套是パークホームズ浅草橋 17 楼的边角房，2025 年 9 月建成，离 JR 浅草桥站步行 2 分钟。有用户称，条件相近的オーベルアーバンツ秋葉原有一套从 7480 万降到 6990 万。 <span class="from">SUUMO、X 用户</span></dd></div><div><dt>晴海</dt><dd>パークタワー晴海 43 楼一套 69 平方米朝北的 3LDK 从 1.3 亿降到 1.2 亿日元，中介手续费打七折。晴海フラッグ PARK VILLAGE F 栋 9 楼一套 89 平方米、三面朝外的 3LDK 挂 1.37 亿，每坪（约 3.3 平方米）509 万。 <span class="from">中介账号、X 用户</span></dd></div><div><dt>丰洲</dt><dd>ブランズタワー豊洲 31 楼一套 43 平方米的 1LDK 挂 7500 万日元，每坪约 571 万。房子里有租客，月租 25.2 万，表面回报率约 4%。 <span class="from">X 用户</span></dd></div><div><dt>港区</dt><dd>ブランズシティ品川ルネキャナル 7 楼一套 68 平方米的 3LDK 挂 1.449 亿日元，房源账号称比港南同年代公寓的成交低约 16%。シティタワー麻布十番 22 楼一套 57 平方米的 1LDK 挂 2 亿，ローレルタワールネ浜松町 6 楼一套 81 平方米的挂 1.468 亿。 <span class="from">房源账号、X 用户</span></dd></div></dl><p class="web">补充来源：<a href="https://www.nomu.com/mansion/id/FD1C2006/" target="_blank" rel="noopener">プラウド神楽坂マークス｜ノムコム</a>、<a href="https://suumo.jp/ms/chuko/tokyo/sc_taito/nc_21741939/" target="_blank" rel="noopener">パークホームズ浅草橋｜SUUMO</a></p><p class="src">原帖<a class="by" href="https://x.com/soramame_kusa/status/2136968638049775772" target="_blank" rel="noopener" title="@soramame_kusa"><img class="av" src="av/soramame_kusa.jpg" alt="" width="18" height="18" loading="lazy">そらまめ</a><a class="by" href="https://x.com/ikehatakun/status/2137008347576672545" target="_blank" rel="noopener" title="@ikehatakun"><img class="av" src="av/ikehatakun.jpg" alt="" width="18" height="18" loading="lazy">いけはたくん</a><a class="by" href="https://x.com/shirokumalax/status/2136984346771005710" target="_blank" rel="noopener" title="@shirokumalax"><img class="av" src="av/shirokumalax.jpg" alt="" width="18" height="18" loading="lazy">シロくま</a><a class="by" href="https://x.com/NANA7TEN10/status/2137000939563413663" target="_blank" rel="noopener" title="@NANA7TEN10"><img class="av" src="av/NANA7TEN10.jpg" alt="" width="18" height="18" loading="lazy">ななまる</a></p></div><ul class="voices"><li><p>内陆站前、偏投资用途的公寓也在慢慢降价，原因更像是买家在后退，年后可能先回稳一点再变差。</p><a class="by" href="https://x.com/YH126c2b/status/2136957175121813533" target="_blank" rel="noopener" title="@YH126c2b"><img class="av" src="av/YH126c2b.jpg" alt="" width="18" height="18" loading="lazy">R3</a></li><li><p>パークホームズ浅草橋里户型相近的房子，挂牌价从 5990 万到 8700 万日元都有，整个市场的定价似乎失灵了。</p><a class="by" href="https://x.com/YH126c2b/status/2136953760849289219" target="_blank" rel="noopener" title="@YH126c2b"><img class="av" src="av/YH126c2b.jpg" alt="" width="18" height="18" loading="lazy">R3</a></li><li><p>ブランズタワー豊洲的 1LDK 最近能租到 30 万日元，如果能谈成涨租，回报率可能接近 5%，但涨租应该不容易。</p><a class="by" href="https://x.com/NANA7TEN10/status/2136966577031688432" target="_blank" rel="noopener" title="@NANA7TEN10"><img class="av" src="av/NANA7TEN10.jpg" alt="" width="18" height="18" loading="lazy">ななまる</a></li></ul></article>
+<article class="topic" id="t27"><div><h3>Apple新年促销可叠加乐天返点4.5%，元旦截止登记<span class="tag">后续</span></h3><p class="stat">6 条帖子，合计浏览 12.7 万次<span class="vt" data-k="story" data-i="27" data-p="2137016458597302622"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p><p class="prev">之前的报道：<a href="2026-12-27-am.html#t32">12月27日早间“Apple新年促销1月2日开始，最高送4.8万礼品卡”</a></p><p class="body lead">乐天的返点网站楽天リーベイツ（Rebates）公布了 Apple 新年促销的返点。从它跳转到 Apple 官网购买促销产品，可得 3% 乐天积分，提前登记再加 1.5%，合计 4.5%。登记 27 日上午 10 点已经开始，2027 年 1 月 1 日晚 11 点 59 分截止。这份积分可以和 Apple 送的礼品卡一起拿。</p><dl class="pts"><div><dt>怎么拿</dt><dd>要等 1 月 2 日零点以后再从 Rebates 跳转，提前跳转会按平时的返点算。用 Apple Store App 或打电话下单没有返点，积分按不含税的价格计算。 <span class="from">楽天リーベイツ</span></dd></div><div><dt>刷乐天卡</dt><dd>用乐天卡分 3 到 24 期付款再加 1.5%，最多 3000 积分，也要登记。Rebates 举例说，256GB 的 iPhone 17 算上礼品卡和全部返点，约合优惠 2.1 万日元。 <span class="from">楽天リーベイツ</span></dd></div><div><dt>哪些划算</dt><dd>按礼品卡占售价的比例算，Beats 360 耳机约 20%，Apple Watch SE 3 和 AirPods Pro 3 约 19%。Mac 里最高的是 13 英寸 MacBook Air，约 14%。 <span class="from">GQ JAPAN</span></dd></div><div><dt>AirTag</dt><dd>上次的限定 AirTag 第一天就送完了，想要的人最好早点下单。另有 3800 日元的达摩图案 AirTag 保护套，1 月 2 日到 15 日限量发售，共六种，买的时候不能挑。 <span class="from">GQ JAPAN</span></dd></div><div><dt>其他店</dt><dd>Bic Style、C smart 等 Apple 专卖店从 1 月 1 日到 5 日办各自的促销。具体内容会在各店网站公布。 <span class="from">GQ JAPAN</span></dd></div></dl><p class="web">补充来源：<a href="https://www.rebates.jp/event/apple-new-year" target="_blank" rel="noopener">Appleの初売り 2027｜楽天リーベイツ</a>、<a href="https://www.gqjapan.jp/article/20261227-apple-2027-gift-new-year-news" target="_blank" rel="noopener">アップル初売り2027、最大4万8000円分を還元</a></p><p class="src">原帖<a class="by" href="https://x.com/IkuraTokyo/status/2136991325379777005" target="_blank" rel="noopener" title="@IkuraTokyo"><img class="av" src="av/IkuraTokyo.jpg" alt="" width="18" height="18" loading="lazy">いくら</a><a class="by" href="https://x.com/ACCN/status/2136854588108206467" target="_blank" rel="noopener" title="@ACCN"><img class="av" src="av/ACCN.jpg" alt="" width="18" height="18" loading="lazy">ACCN</a><a class="by" href="https://x.com/GQJAPAN/status/2136928036775985346" target="_blank" rel="noopener" title="@GQJAPAN"><img class="av" src="av/GQJAPAN.jpg" alt="" width="18" height="18" loading="lazy">GQ JAPAN</a></p></div><ul class="voices"><li><p>13 英寸 MacBook Air 扣掉礼品卡后是 19.28 万日元，仍比刚发售时的 18.48 万贵，扣完比发售价便宜的只有 Apple Watch SE 3、AirPods Pro 3 等五款。</p><a class="by" href="https://x.com/MURA_mal/status/2136959519653863610" target="_blank" rel="noopener" title="@MURA_mal"><img class="av" src="av/MURA_mal.png" alt="" width="18" height="18" loading="lazy">MURA</a></li><li><p>四家便利店买 Apple 礼品卡有 10% 返还，每家最多买 5 万日元，合计最多返 2 万，到 1 月 5 日为止，可以先买卡再用来付款。</p><a class="by" href="https://x.com/Rabbidayonn/status/2137016458597302622" target="_blank" rel="noopener" title="@Rabbidayonn"><img class="av" src="av/Rabbidayonn.jpg" alt="" width="18" height="18" loading="lazy">らび金融</a></li><li><p>不需要 AirTag 的人可以把它卖掉，这样算下来 iPhone 更便宜。</p><a class="by" href="https://x.com/yuusan_HomeLove/status/2136962650139685333" target="_blank" rel="noopener" title="@yuusan_HomeLove"><img class="av" src="av/yuusan_HomeLove.jpg" alt="" width="18" height="18" loading="lazy">ゆーさん</a></li></ul></article>
+<ul class="smalls"><li id="t28"><b>山田电机M5版14寸MacBook Pro降到约21万日元</b><span class="tag">后续</span><p>家电连锁店山田电机（ヤマダ電機）的网店把 M5 芯片的 14 英寸 MacBook Pro 标价 24.98 万日元，放进购物车再减 4 万，实付 20.98 万。这款是 16GB 内存、1TB 硬盘的银色机型，键盘是英文布局，习惯日文键盘的人要留意。它比 Apple 官网 3 月时的价格便宜 7 万，也比同一家店 22.28 万的 M5 版 MacBook Air 便宜。页面写着 1 个月内发货，价格栏没有写优惠到哪天。</p><p class="prev">之前的报道：<a href="2026-12-23-am.html#t44">12月23日早间“有用户称M5版14寸MacBook Pro降到23万日元”</a></p><div class="bys"><a class="by" href="https://x.com/skyblue_1985jp/status/2137018128022561070" target="_blank" rel="noopener" title="@skyblue_1985jp"><img class="av" src="av/skyblue_1985jp.jpg" alt="" width="18" height="18" loading="lazy">Skyblue</a><a class="by" href="https://x.com/gatapishichan/status/2136976027293516266" target="_blank" rel="noopener" title="@gatapishichan"><img class="av" src="av/gatapishichan.jpg" alt="" width="18" height="18" loading="lazy">beetles-fan</a><span class="vt" data-k="story" data-i="28" data-p="2137018128022561070"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></div></li><li id="t29"><b>名主持みのもんた长子继承豪宅，5.1亿遗产税改分期</b><p>2025 年 3 月去世的电视主持人みのもんた，留下了据称约 40 亿日元的遗产。据《デイリー新潮》（周刊新潮的网站）报道，长子继承了镰仓一座约 1 万平方米的豪宅，没能按期缴清遗产税，改为分期缴纳。财务省 10 月在豪宅上设了抵押，金额约 6.4 亿日元，其中税款约 5.1 亿，分期产生的利息税约 1.3 亿。日本的遗产税原则上要在去世后 10 个月内用现金一次缴清，经税务署同意可以分 5 到 20 年缴，但要提供担保，断缴时担保的房产可能被扣押。</p><div class="bys"><a class="by" href="https://x.com/nanjstu/status/2137008519266398708" target="_blank" rel="noopener" title="@nanjstu"><img class="av" src="av/nanjstu.jpg" alt="" width="18" height="18" loading="lazy">なんじぇいスタジアム</a><a class="by" href="https://x.com/dustbox613goal/status/2137012898077856210" target="_blank" rel="noopener" title="@dustbox613goal"><img class="av" src="av/dustbox613goal.jpg" alt="" width="18" height="18" loading="lazy">きゃん太郎</a><span class="vt" data-k="story" data-i="29" data-p="2137012898077856210"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></div></li><li id="t30"><b>年收2500万该不该买木场？购房建议引发争论</b><p>公寓博主マンションマニア给一位年收 2500 万日元的咨询者推荐了江东区的木场、东阳町和住吉，理由是到大手町约 20 分钟、能买三居室，也适合打算要二胎的家庭。有用户说这个回答没有错，但自己有这个收入绝不会选这一带。另外两位用户反驳，一位说家庭年收 2500 万住木场没什么不好，一位说清澄白河、门前仲町一带年收超过 2000 万的人很常见。这位博主 3 月回答另一位咨询者时说过，条件相近的公寓，价格按南砂町、东阳町、木场的顺序依次升高。</p><div class="bys"><a class="by" href="https://x.com/shenmacro/status/2137025839330193878" target="_blank" rel="noopener" title="@shenmacro"><img class="av" src="av/shenmacro.jpg" alt="" width="18" height="18" loading="lazy">Shen</a><a class="by" href="https://x.com/kp_itabashi/status/2136982924583215558" target="_blank" rel="noopener" title="@kp_itabashi"><img class="av" src="av/kp_itabashi.jpg" alt="" width="18" height="18" loading="lazy">けぴ</a><span class="vt" data-k="story" data-i="30" data-p="2137025839330193878"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></div></li></ul>
+<ul class="tweets"><li class="tw" id="t41"><div class="hd"><img class="av" src="av/take4_fire.jpg" alt="" width="36" height="36" loading="lazy"><div><b>たけ</b> <span>@take4_fire</span><br><span>12月26日 15:15，赞 2,055</span></div></div><p class="tx">しれっとまた負担増。
+最初は少ない金額からスタートして、負担慣れさせてから徐々に増やしていく。</p><div class="q"><b>テレ朝NEWS</b> <span>@tv_asahi_news</span><p>「子ども・子育て支援金」来年度は平均350円　今年度から100円の負担増　こども家庭庁 <a href="https://news.tv-asahi.co.jp/news_society/articles/000557873.html" target="_blank" rel="noopener">https://news.tv-asahi.co.jp/news_society/articles/000557873.…</a>
+@tv_asahi_news</p></div><p class="ft"><a href="https://x.com/take4_fire/status/2136707415626387522" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="41" data-p="2136707415626387522"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t64"><div class="hd"><img class="av" src="av/gokou_ex.jpg" alt="" width="36" height="36" loading="lazy"><div><b>後光</b> <span>@gokou_ex</span><br><span>12月27日 06:02，赞 1,149</span></div></div><p class="tx">なんか値付けがバグってる中古パソコン買った。9900X、RTX5080、32GB、1TBでたったの20万。煮ても焼いても美味しいのでどうしようかなこれ？</p><a class="mw" href="https://x.com/gokou_ex/status/2136930646622949700" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HafnGLMaQAAi-JG.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/gokou_ex/status/2136930646622949700" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="64" data-p="2136930646622949700"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t50"><div class="hd"><img class="av" src="av/dragoninvest1.jpg" alt="" width="36" height="36" loading="lazy"><div><b>ぷーさん</b> <span>@dragoninvest1</span><br><span>12月26日 21:37，赞 200</span></div></div><p class="tx">これ、本当にそう思います。
+
+法人化すると節税になるという話はよく聞きますが、法人に数億円貯まった後、どうやって個人に吐き出すのかまで考えている人は、意外と少ない気がします。
+
+法人化は入口よりも出口の方が難しいんですよね🤣
+
+法人税を払って、会社にお金を残す。
+
+そのお金を個人に移そうとすると、今度は個人側でも課税される。
+
+会社を解散して残ったお金を受け取る場合も、利益の蓄積に相当する部分には、みなし配当課税が生じます。
+
+実際、2026年6月の国税庁の非上場株式の評価に関する検討資料でも、清算時のみなし配当課税について、最大55％という税率が示され…</p><div class="q"><b>税理士ねこころ（平川文菜）</b> <span>@nekokoroconsul1</span><p>個人事業主 vs 法人化
+ですが、個人的には個人事業主のまま続けることのメリットも大きい気がする。
+法人から吐き出す際に税金かかっちゃうし。
+最近よく聞かれるのでnoteにしました🐈
+
+お暇な際にぜひ。</p></div><p class="ft"><a href="https://x.com/dragoninvest1/status/2136803625108439472" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="50" data-p="2136803625108439472"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t59"><div class="hd"><img class="av" src="av/retired_porter.jpg" alt="" width="36" height="36" loading="lazy"><div><b>ポーター</b> <span>@retired_porter</span><br><span>12月27日 02:00，赞 192</span></div></div><p class="tx">韓国人から見ると、
+日本のオルカンは本当に羨ましいです。
+
+年0.05775%の信託報酬で、
+全世界の株式に投資できるなんて。
+
+韓国にも似たETFはありますが、
+総報酬は年0.25%。
+
+4倍以上です。</p><p class="ft"><a href="https://x.com/retired_porter/status/2136869853294460943" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="59" data-p="2136869853294460943"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t37"><div class="hd"><img class="av" src="av/ropponginza.jpg" alt="" width="36" height="36" loading="lazy"><div><b>ギンギン</b> <span>@ropponginza</span><br><span>12月27日 10:03，赞 160</span></div></div><p class="tx">東京23区、No. 1マンション
+
+港区：アマンレジデンス東京
+北区：ザ・タワー十条
+中央区：パークタワー勝どき
+江東区：ブランズタワー豊洲
+墨田区：ブリリアタワー東京
+練馬区：プラウドタワー練馬
+足立区：千住ザ・タワー
+葛飾区：プラウドタワー金町
+杉並区：パークシティ浜田山
+文京区：パークコート文京小石川ザ・タワー
+目黒区：中目黒アトラスタワー
+品川区：ブリリアタワーズ目黒
+豊島区：目白ガーデンヒルズ
+中野区：パークシティ中野ザタワー
+台東区：パークタワー上野池之端
+新宿区：
+渋谷区：
+大田区：
+板橋区：
+荒川区：
+江戸川区：プラウドタワー小岩フロント…</p><p class="ft"><a href="https://x.com/ropponginza/status/2136991280337240341" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="37" data-p="2136991280337240341"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t46"><div class="hd"><img class="av" src="av/positivenumber1.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Mimi Yamazaki</b> <span>@positivenumber1</span><br><span>12月26日 16:29，赞 129</span></div></div><p class="tx">【日本政府来年度予算案：税収100円につき、国が払う
+利息だけで16円→18円→21円？ 実は日銀が利上げを止
+めても増えるんです】
+
+借りた金額は同じなのに、年間の利息が1万円から28万円に。
+
+「えっ、28倍？」
+
+これ、実際に日本政府が発行した10年国債の話です。
+2016年12月の表面利率　0.1％
+2026年12月の表面利率　2.8％
+わかりやすく1,000万円あたりで計算すると、こうなります。
+
+先日、住宅ローンの話を書きましたが、今日は日本政府の借り換えのお話。
+
+12月25日、高市内閣が決めた来年度の予算案。一般会計は過去最大の約152兆…</p><a class="mw" href="https://x.com/positivenumber1/status/2136726163493933377" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/amplify_video_thumb/2136724639283843072/img/00Sp-OEzfCpmDMJ9.jpg" alt="" loading="lazy"><span class="mk">视频</span></a><p class="prev">之前的报道：<a href="2026-12-25-pm.html#t31">12月25日晚间“2027年度预算案获内阁通过，利息支出近16万亿日元”</a></p><p class="ft"><a href="https://x.com/positivenumber1/status/2136726163493933377" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="46" data-p="2136726163493933377"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t48"><div class="hd"><img class="av" src="av/IsonoNaoyuki.jpg" alt="" width="36" height="36" loading="lazy"><div><b>磯野直之</b> <span>@IsonoNaoyuki</span><br><span>12月27日 08:48，赞 128</span></div></div><p class="tx">異次元緩和で日銀が供給する資金は日本の経済に必要な量の数倍、数十倍に膨らんだ。それでも激しいインフレにならなかったのは、タンス預金で死蔵されたり、銀行預金が貸し出しに回らず眠っていた部分が多いから。「物価は上がらない」というノルムがあったのかも知れない。
+しかし、インフレで眠っていた資金が動き出すとインフレ、円安は止まらなくなる。</p><div class="q"><b>藤巻健史</b> <span>@fujimaki_takesi</span><p>経済実態に対して、お金が少なすぎればお金の価値が上昇し、デフレになるから、経済規模に合わせてお金を増やすのは必要。しかし、増やしすぎればお金の価値が毀損し10,000円札で少ししかものを買えなくなる(=物価上昇=インフレ)。
+日本は30年間でGDPが1.25倍にしかなっていないのにお金を10倍にしたからお金の価値が棄損</p></div><p class="ft"><a href="https://x.com/IsonoNaoyuki/status/2136972570054586795" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="48" data-p="2136972570054586795"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t47"><div class="hd"><img class="av" src="av/Yuto_Headline.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Yuto Haga</b> <span>@Yuto_Headline</span><br><span>12月27日 11:34，赞 126</span></div></div><p class="tx">国内財政は一段と景気頼みに。国債増発余地も限定的で、景気後退に対し一段と脆弱化している。円安による輸入物価高が小売に波及する下、利上げも止まらない。●●ショックで追加補正が組まれれば円安・長－超長期金利上昇、相対で米経済が強ければ金利差拡大でドル・円は目も当てられなくなる。</p><a class="mw" href="https://x.com/Yuto_Headline/status/2137014309289132176" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/Hagt2rob0AESJjM.png" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/Yuto_Headline/status/2137014309289132176" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="47" data-p="2137014309289132176"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t54"><div class="hd"><img class="av" src="av/DoGA_CGanime.jpg" alt="" width="36" height="36" loading="lazy"><div><b>DoGA</b> <span>@DoGA_CGanime</span><br><span>12月27日 09:44，赞 117</span></div></div><p class="tx">実は今年、税務調査を受けた。
+
+税務調査を受けると、税務署側も意地でも問題点を見つけ、追徴課税するらしい。
+
+しかし、税務署から、
+「更正決定等をすべきと認められない旨の通知書」
+が届く。
+
+これは、“申告内容に間違いは見つかりませんでした”という公式な文書。
+なんとも役所らしい名称だね。</p><a class="mw" href="https://x.com/DoGA_CGanime/status/2136986444434677825" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HagZvaDaIAAeGzg.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/DoGA_CGanime/status/2136986444434677825" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="54" data-p="2136986444434677825"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t49"><div class="hd"><img class="av" src="av/IssekiNagae.jpg" alt="" width="36" height="36" loading="lazy"><div><b>@IssekiNagae</b> <span>@IssekiNagae</span><br><span>12月27日 07:15，赞 87</span></div></div><p class="tx">いや、行き過ぎた円安はいまや悪です
+輸出が増える？
+円安で額は増えたが輸出量は円高の時と全く変わりません
+労働力不足で工場がもうみんな海外だからです
+
+だから日本は莫大な貿易赤字なんですよ。
+韓国も台湾も貿易黒字です</p><div class="q"><b>上杉鷹山</b> <span>@war_sted</span><p>また円安＝悪という短絡的な悲観論か。
+円高にも円安にもメリット・デメリットがある。為替だけで経済の優劣は決まらない。
+あと名目GDPも700兆円超えが見込まれる中、株高まで否定する意味が分からない。世界でも経済成長とともに株価も上昇するのは当然。
+浅すぎて、もはや経済論ではなく陰謀論。</p></div><p class="ft"><a href="https://x.com/IssekiNagae/status/2136949071554429196" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="49" data-p="2136949071554429196"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t52"><div class="hd"><img class="av" src="av/cliser_tax.jpg" alt="" width="36" height="36" loading="lazy"><div><b>谷翔一郎</b> <span>@cliser_tax</span><br><span>12月26日 19:22，赞 84</span></div></div><p class="tx">気持ちはわかるんですが、これは整理が必要です🧐
+・一般国民55% これは最高税率で、法定相続分で6億円を超えた部分にだけかかる税率です。基礎控除もあるので、大半の方はそもそも相続税がかかりません。
+・中国人0% これも違います。日本にある財産は、国籍も住所も関係なく日本の相続税の対象です。
+・政治家0% 個人の財産には普通に相続税がかかります。かからないのは「政治団体のお金」で、個人の財産ではないという建付けだからです。ただ、団体を子どもが引き継げば実質的に承継できてしまう。ここは税率ではなく、政治資金の制度の問題として議論すべきところです。
+・宗教団体…</p><div class="q"><b>受付嬢</b> <span>@infj_fire</span><p>相続税の税率
+
+・一般国民55%
+・中国人0%
+・政治家0%
+・宗教団体0%
+
+これ、おかしくない？</p></div><p class="ft"><a href="https://x.com/cliser_tax/status/2136769718765916590" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="52" data-p="2136769718765916590"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t32"><div class="hd"><img class="av" src="av/sakooonya1906.jpg" alt="" width="36" height="36" loading="lazy"><div><b>クラピカの眼</b> <span>@sakooonya1906</span><br><span>12月26日 12:11，赞 73</span></div></div><p class="tx">住友不動産の新築のタワーマンションを内見したけど、値下げをするつもりないみたいですね。来年から金利上昇して不動産は冷え込むのに強気でびっくり🫢
+60平米ないのに販売価格1億超えるのはちょっと高いな💦</p><p class="ft"><a href="https://x.com/sakooonya1906/status/2136661198762639556" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="32" data-p="2136661198762639556"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t58"><div class="hd"><img class="av" src="av/somyan_r.jpg" alt="" width="36" height="36" loading="lazy"><div><b>そみゃん~2026年7月からの5000万</b> <span>@somyan_r</span><br><span>12月27日 00:44，赞 64</span></div></div><p class="tx">🌍オルカンの約39年間のリターンをまとめてみた
+
+【円建て・配当込み】
+
+1988年：+27.9%
+1989年：+35.2%🔥
+1990年：−21.2%💀
+1991年：+10.3%
+1992年：−4.2%
+1993年：+11.7%
+1994年：−6.4%
+1995年：+23.9%
+1996年：+26.9%
+1997年：+29.6%
+1998年：+5.8%
+1999年：+14.6%
+2000年：−3.6%
+2001年：−3.6%
+2002年：−26.6%💀
+2003年：+21.6%
+2004年：+10.7%
+2005年：+28.3%
+2006年：+22.7…</p><p class="ft"><a href="https://x.com/somyan_r/status/2136850659152658445" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="58" data-p="2136850659152658445"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t55"><div class="hd"><img class="av" src="av/aya_life_work.jpg" alt="" width="36" height="36" loading="lazy"><div><b>あや</b> <span>@aya_life_work</span><br><span>12月26日 21:00，赞 63</span></div></div><p class="tx">え、ちょっと待って。
+国民年金って40年払うと約860万円で、
+65歳から毎年約85万円もらえるんだよね？
+ってことは、75歳すぎたら元取れるじゃん。
+「年金は払い損」って、何歳までの話？</p><p class="ft"><a href="https://x.com/aya_life_work/status/2136794153346605333" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="55" data-p="2136794153346605333"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t42"><div class="hd"><img class="av" src="av/HamiJeJe.jpg" alt="" width="36" height="36" loading="lazy"><div><b>ハミ・ジェジェ</b> <span>@HamiJeJe</span><br><span>12月27日 08:24，赞 62</span></div></div><p class="tx">国保上限6年連続上げ、手取りが消える。
+
+自営業やフリーランス、退職後に国民健康保険へ入った人にとって、またしても静かな負担増が迫っています。2027年度の税制改正議論と厚労省案で、国保の年間上限額にあたる賦課限度額が6年連続で引き上げられる見通しとなりました。
+
+「上限が上がるのは高所得者だけの話でしょ」と他人事のように流す声もありますが、実際の数字を並べてみると決して安心できる構造ではありません。
+
+・医療分の上限は93万円から96万円へ3万円引き上げ（基礎賦課分69万円＋後期高齢者支援金分27万円）
+・介護納付金分17万円は据え置きで、医療と介護だ…</p><p class="ft"><a href="https://x.com/HamiJeJe/status/2136966340875534505" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="42" data-p="2136966340875534505"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t53"><div class="hd"><img class="av" src="av/fpfinance12.jpg" alt="" width="36" height="36" loading="lazy"><div><b>えふぴいさん</b> <span>@fpfinance12</span><br><span>12月27日 09:27，赞 55</span></div></div><p class="tx">ちなみに「ルール通り」にやったうえで否認されたものは以下があるぞ。
+
+•ガンで余命数ヶ月と告知された。
+•横浜銀行に余命宣告受けたと相談したら借入で収益不動産を買おうと提案された。
+提案通り買って引渡しを受けて数ヶ月後に亡くなった。
+•ルール通りで申告し相続税ゼロ。
+•当たり前だけど否認。
+
+常識で考えてダメだろ。</p><div class="q"><b>dzp</b> <span>@Promise_dzp</span><p>13億8,700万円で買ったマンション2棟が、相続税の計算では「3億3,370万円」に化けた。
+
+その評価額の差を使って、相続税をきっちり「0円」にした一家がいる。
+
+亡くなったのは94歳の資産家男性。90歳を過ぎてから、信託銀行などから計10億円あまりを借り入れ、東京・杉並区と川崎市のマンションを1棟ずつ購入した。
+</p></div><p class="ft"><a href="https://x.com/fpfinance12/status/2136982209420755193" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="53" data-p="2136982209420755193"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t44"><div class="hd"><img class="av" src="av/chibiusachi.png" alt="" width="36" height="36" loading="lazy"><div><b>ちびうさ</b> <span>@chibiusachi</span><br><span>12月27日 12:07，赞 44</span></div></div><p class="tx">楽天証券の情報漏洩の影響で通常1銘柄3,300円の投信移管手数料が今は無料なのでせっかくなんで持ってる投信の一部を野村証券に移管する。あらためて思ったのは、「楽天・全世界株式」や「楽天・S&amp;P500」みたいな証券会社独自のファンドは何かあっても他社に移せないということ。やっぱり「eMAXIS Slim」みたいにどの証券会社でも扱ってる商品を持っておくのが無難だな〜。</p><div class="q"><b>ちびうさ🐰@無給兎ブロガー ( ³_³ )💜</b> <span>@chibiusachi</span><p>野村證券のWeb担保ローンやってる人へ。楽天証券、投資信託の移管手数料が当面の間は無料に。日本株と米国株は手数料無料なんだけど投資信託は1銘柄あたり3300円の移管手数料がかかるのがネックなんだけど今回の情報漏洩の影響なのかしばらくは無料で移管できる。。。
+<a href="https://www.rakuten-sec.co.jp/s" target="_blank" rel="noopener">https://www.rakuten-sec.co.jp/s</a></p></div><a class="mw" href="https://x.com/chibiusachi/status/2137022405918998973" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/Hag6jV4a4AAPFCp.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/chibiusachi/status/2137022405918998973" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="44" data-p="2137022405918998973"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t33"><div class="hd"><img class="av" src="av/hei19991211.jpg" alt="" width="36" height="36" loading="lazy"><div><b>ヘイ</b> <span>@hei19991211</span><br><span>12月27日 08:21，赞 42</span></div></div><p class="tx">2024年まで政策金利はマイナスだったのが今月には1.5%、2027年も2回の利上げがあり、来年には政策金利が2%までになることが予想されている。2%金利が上がれば住宅ローンを変動金利で借りている人は厳しくなるし、借入して賃貸で回していてもキャッシュフローはマイナスになるとろもある。来年には不動産は大量に売りに出され、転売業者が倒産したり、個人でも破産者が続出して競売物件が増えることが予想される。売り物件は大量に出るが、外国人投資家も購入から売却に転じ、購入する層が減り、物件が売れなくなり、物件価格が下がるという負のスパイラルになる。
+2027年は不動産…</p><p class="ft"><a href="https://x.com/hei19991211/status/2136965570625229031" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="33" data-p="2136965570625229031"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t65"><div class="hd"><img class="av" src="av/26MErOHCzn88762.jpg" alt="" width="36" height="36" loading="lazy"><div><b>IT転職チャンネル</b> <span>@26MErOHCzn88762</span><br><span>12月26日 15:00，赞 42</span></div></div><p class="tx">【外資IT企業の年収ピラミッド｜2026年版】
+
+👑 2,000万円以上
+・Google Cloud：2,238万円
+・Meta：2,084万円
+
+🔵 1,500〜1,999万円
+・Google：1,822万円
+・ServiceNow：1,731万円
+
+🔵 1,300〜1,499万円
+・Adobe：1,408万円
+・AWS：1,378万円
+・Cisco：1,312万円
+・Microsoft：1,310万円
+
+🔵 1,000〜1,299万円
+・日本オラクル：1,298万円
+・Salesforce：1,188万円
+・SAP：1,171万円
+
+🔵 1,000万…</p><a class="mw" href="https://x.com/26MErOHCzn88762/status/2136703559605637381" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HabW8DRaEAAB9Th.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/26MErOHCzn88762/status/2136703559605637381" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="65" data-p="2136703559605637381"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t60"><div class="hd"><img class="av" src="av/Nasdaq_sergeant.jpg" alt="" width="36" height="36" loading="lazy"><div><b>レバナス軍曹</b> <span>@Nasdaq_sergeant</span><br><span>12月26日 20:37，赞 41</span></div></div><p class="tx">【1億円でFIREは無理？】
+一般的に生涯年収は3億円弱と言われます。
+これに加えて、年金収入は4000万円(※公務員又は会社員で65歳から男性平均寿命81歳までの間受け取る場合)。
+多くの人が3億4000万円前後を生涯のうちに受け取るわけです。
+
+1億円はこれの概ね1/3に相当するため、単純計算で人生の1/3を賄うことができる。
+投資をしなくとも27年分(※男性平均寿命81歳)の生活費になるわけです。
+投資すれば当然資産寿命は伸びる。
+
+また、4%ルールを適用した場合でも、税引き後で約320万円をほぼ永久に受け取ることができます。
+※実際には全資産を株…</p><p class="ft"><a href="https://x.com/Nasdaq_sergeant/status/2136788363969437990" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="60" data-p="2136788363969437990"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t63"><div class="hd"><img class="av" src="av/wankichi_wan.jpg" alt="" width="36" height="36" loading="lazy"><div><b>ねこ先生</b> <span>@wankichi_wan</span><br><span>12月27日 06:36，赞 39</span></div></div><p class="tx">【キャッシュレス決済の店舗側の手数料】
+
+キャッシュレス導入してるのに、頑なに現金払いさせようとする自転車屋に遭遇したので手数料調べてみた。
+
+・現金：0%
+・COIN+：0.99%
+・PayPay：1.60〜1.98%
+・楽天ペイ：2.00〜2.95%
+・au PAY：2.60%
+・d払い：2.60%
+・メルペイ：2.60%
+・Suica、PASMO：2.95%
+・楽天Edy、nanaco、WAON：2.95%
+・iD、QUICPay：3.24%
+・クレジットカード：2.20〜3.25%
+
+※代表的な料金プラン。契約条件により異なり、一部は別途消費税。…</p><p class="ft"><a href="https://x.com/wankichi_wan/status/2136939156307952002" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="63" data-p="2136939156307952002"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t43"><div class="hd"><img class="av" src="av/taraba777.jpg" alt="" width="36" height="36" loading="lazy"><div><b>越前</b> <span>@taraba777</span><br><span>12月27日 11:51，赞 32</span></div></div><p class="tx">ただし入出金禁止になるのかな・・？ｗ</p><div class="q"><b>Polymarket Japan</b> <span>@polymarketjapan</span><p>【話題】日本ブロックチェーン協会、仮想通貨の確定申告を不要にする制度を政府に要望
+
+・国内取引所の特定口座で完結する取引が対象
+・取引所が税金を差し引く方式を選択可能に
+・税制改正に向けて計9項目を提出</p></div><p class="ft"><a href="https://x.com/taraba777/status/2137018587147886592" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="43" data-p="2137018587147886592"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t57"><div class="hd"><img class="av" src="av/7000_fire.jpg" alt="" width="36" height="36" loading="lazy"><div><b>ちみ太</b> <span>@7000_fire</span><br><span>12月26日 13:31，赞 25</span></div></div><p class="tx">仮に45歳からNISAで億り人を目指すとして、
+
+前提
+・毎月30万円入金
+・年率7%で複利運用
+として
+
+1億円到達予定：72歳
+
+これが現実なのよ
+
+定年を超えてて、ただの小金持ちの爺さんの出来上がり😭
+
+なんとなくNISAやってる人、ちゃんとゴールと時間軸意識してる？？！月30万入れてもこれだからね？！！</p><p class="ft"><a href="https://x.com/7000_fire/status/2136681328812900520" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="57" data-p="2136681328812900520"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t39"><div class="hd"><img class="av" src="av/knhtmy36.jpg" alt="" width="36" height="36" loading="lazy"><div><b>金保智也</b> <span>@knhtmy36</span><br><span>12月26日 21:52，赞 24</span></div></div><p class="tx">15年前は4,380万円でこんな家が建てれたけど今は・・・
+ 
+ ・鉄骨造、220㎡の3階建て二世帯住宅
+ ・キッチン・風呂・洗面も2つずつ。
+ちなみに土地と家具は別です。
+ 
+今これ建てたらいくらするんやろ。</p><a class="mw" href="https://x.com/knhtmy36/status/2136807460262519015" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/Had2Hbca4AASXmp.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/knhtmy36/status/2136807460262519015" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="39" data-p="2136807460262519015"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t40"><div class="hd"><img class="av" src="av/asahicom.png" alt="" width="36" height="36" loading="lazy"><div><b>朝日新聞デジタル編成席</b> <span>@asahicom</span><br><span>12月27日 12:30，赞 24</span></div></div><p class="tx">生活保護費で借りられる部屋がない　家賃高騰で基準超え「緊急事態」
+<a href="https://www.asahi.com/articles/ASVDQ32V7VDQUTFL00SM.html?ref=tw_asahicom" target="_blank" rel="noopener">https://www.asahi.com/articles/ASVDQ32V7VDQUTFL00SM.html?ref…</a> 
+
+埼玉県で困窮者の相談支援活動をしているNPO法人ほっとプラスの平田真基・代表理事は、「不動産会社をいくつも訪ね、十数軒のアパートをあたっても家が決まらないこともある」と話す。
+
+すでに入居中の利用者が家賃値上げを打診されたとき、住宅扶助額を超過させないため、家賃本体ではなく共益費などの値上げに変更してもらったこともあったという。
+
+管理費・共…</p><p class="ft"><a href="https://x.com/asahicom/status/2137028267374690581" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="40" data-p="2137028267374690581"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t51"><div class="hd"><img class="av" src="av/SiwasuToru.jpg" alt="" width="36" height="36" loading="lazy"><div><b>師走トオル</b> <span>@SiwasuToru</span><br><span>12月27日 13:02，赞 20</span></div></div><p class="tx">「年収８００万のフリーランスと会社員だと会社員の方が有利」みたいな話をよく聞くけど、実態はそうでもないんですが、まあこれは１０年広まらないんで今後１０年も同じ話を聞き続けるんでしょう。
+
+35歳独身新宿区として、取られる税金（主に所得税と住民税）と保険料が合計で会社員で２００万円、フリーランスで２５０万円ぐらいになるのでそういう説が出るのは分かる。(会社員は厚生年金、フリーランスは国民年金含む）
+
+でもフリーランス三種の神器、
+
+・文芸美術国民健康保険
+・小規模企業共済年間84万円
+・青色申告特別控除
+
+さらに家賃按分など最低限の経費、少なく見積もって1…</p><p class="ft"><a href="https://x.com/SiwasuToru/status/2137036377930014889" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="51" data-p="2137036377930014889"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t56"><div class="hd"><img class="av" src="av/Ss4biECEca75983.jpg" alt="" width="36" height="36" loading="lazy"><div><b>しゅんしゅん</b> <span>@Ss4biECEca75983</span><br><span>12月26日 19:48，赞 19</span></div></div><p class="tx">私が若ければこの作戦したかったと思ってました👴
+
+iDeCoだけで見れば手数料の割合が多いように見えますけど例えば
+NISA4.5万円
+iDeCo0.5万円
+で積み立てればトータル5万円に対して手数料120円と考えたら大した割合ではないと思うんですよね。
+それ以上に退職所得控除が大きいと思うんですよね。
+
+でも実際に若かったら老後の事なんか知らん！！！ってなると思います🤣</p><div class="q"><b>ねねちゃん🐰</b> <span>@crayon__nene</span><p>iDeCoに月5,000円。
+少なすぎて「いらないw」って笑われちゃいました…。
+
+少額でもコツコツ積み立てることに意味があると思ってたけど、この金額じゃ手数料負けしちゃうんでしょうか？😔</p></div><p class="ft"><a href="https://x.com/Ss4biECEca75983/status/2136776054689968459" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="56" data-p="2136776054689968459"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t35"><div class="hd"><img class="av" src="av/senkyo_kawahata.jpg" alt="" width="36" height="36" loading="lazy"><div><b>川畑よしとも 中央区議会議員</b> <span>@senkyo_kawahata</span><br><span>12月26日 15:37，赞 12</span></div></div><p class="tx">築地の再開発。CGでうまく画面に入れ込んでいただきました。
+
+これだけの高層建築物が築地にできることはなかなかイメージができません。今は何もない更地。すべての建物が完成すれば延べ床面積120万平米の巨大な「街」が新たに出現します。
+
+再開発はプラス面だけでなくマイナス面もしっかり検証する必要があります。まず、都心の温暖化をさらに加速する可能性があります。汐留再開発によって都心部の気温が上昇したという調査もあり、隣接する築地に200m級のビルを密集して7棟も建てると更なる気温上昇が懸念されます。また、風の通り道になる歩道は強風に悩まされる危険性もあります。…</p><div class="q"><b>megarebo</b> <span>@megarebo1962</span><p>築地再開発のおさらいです🥳</p></div><p class="ft"><a href="https://x.com/senkyo_kawahata/status/2136712897955008797" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="35" data-p="2136712897955008797"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t38"><div class="hd"><img class="av" src="av/PageTurner_and.jpg" alt="" width="36" height="36" loading="lazy"><div><b>ブリリアント</b> <span>@PageTurner_and</span><br><span>12月27日 00:44，赞 11</span></div></div><p class="tx">モモレジさんのデザイン部門金賞はザ・レジデンス三番町なのがちょっと意外でした。銅賞のパークホームズ東高円寺の方が印象的かも？（現地未確認ですが……）</p><a class="mw" href="https://x.com/PageTurner_and/status/2136850608045146595" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HaeeTV0akAAhlvj.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/PageTurner_and/status/2136850608045146595" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="38" data-p="2136850608045146595"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t36"><div class="hd"><img class="av" src="av/bio_re1.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Re</b> <span>@bio_re1</span><br><span>12月27日 13:08，赞 10</span></div></div><p class="tx">高輪ゲートウェイ駅東側連絡通路、11月半ばの時点では穴も掘られていなかった記憶。今は鉄骨の山留めが入った状態。エレベーターだけ先行設置ならあと半年くらいでいけそう？
+
+1.地中に基礎杭を施工する。
+2.周囲を掘削し、山留めを設置する。←いま多分ここ
+3.鉄筋を組み、コンクリートを流し込んで基礎を造る。
+4.橋脚を建てる。
+5.土を埋め戻し、仮設の鉄骨を撤去する。
+6.上部の歩行者デッキを架設する。</p><div class="q"><b>カケフ</b> <span>@JTCnoKakeFu</span><p>高輪ゲートウェイ駅の港南口、地下に穴を掘っててほんの少しだけ進展。
+周囲がうら寂しい。</p></div><a class="mw" href="https://x.com/bio_re1/status/2137037832644399315" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HahIlKLbYAAjjhd.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/bio_re1/status/2137037832644399315" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="36" data-p="2137037832644399315"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t31"><div class="hd"><img class="av" src="av/fairpartlydogs.jpg" alt="" width="36" height="36" loading="lazy"><div><b>みどりの投資家</b> <span>@fairpartlydogs</span><br><span>12月27日 08:00，赞 6</span></div></div><p class="tx">パークコート御茶ノ水、第2期は2月中旬販売予定。
+
+約75㎡の3LDKで1億6,780万円、坪約741万円（予定）。
+
+月島や豊海も2月に次期販売を控えています。
+
+金利上昇後の都心マンション市場、年明けの販売価格と契約状況が気になりますね。</p><a class="mw" href="https://x.com/fairpartlydogs/status/2136960269159117140" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HagCCa4bkAA917_.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/fairpartlydogs/status/2136960269159117140" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="31" data-p="2136960269159117140"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t34"><div class="hd"><img class="av" src="av/deveneko.png" alt="" width="36" height="36" loading="lazy"><div><b>デベ猫</b> <span>@deveneko</span><br><span>12月27日 12:13，赞 6</span></div></div><p class="tx">六本木ヒルズの西隣、西麻布三丁目北東地区の54階・約200m。事業計画書を新旧で比べると、延べ床はほぼ同じまま、工事費が514億円から1,028億円へ2倍になっていました。6〜45階が住宅約500戸、その上が2030年開業予定のホテル「カペラ東京」。12月の現地写真では地上の躯体工事が始まっています。</p><a class="mw" href="https://x.com/deveneko/status/2137023916090839326" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HaKdTCqbcAAvNJ_.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/deveneko/status/2137023916090839326" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="34" data-p="2137023916090839326"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t61"><div class="hd"><img class="av" src="av/kamomesan77.jpg" alt="" width="36" height="36" loading="lazy"><div><b>かもめ</b> <span>@kamomesan77</span><br><span>12月27日 13:09，赞 4</span></div></div><p class="tx">300万円から月2万円ずつ取り崩しても、10年後に約184万円残る計算です。
+
+取り崩した合計は240万円。
+運用しなければ残りは60万円。年5%で回り続けると、差は約124万円になります。
+
+貯める時だけじゃなく、使う時も運用を止めないかどうかで、残り方がだいぶ変わる。</p><p class="ft"><a href="https://x.com/kamomesan77/status/2137038157430591670" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="61" data-p="2137038157430591670"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t62"><div class="hd"><img class="av" src="av/Toyokeizai.jpg" alt="" width="36" height="36" loading="lazy"><div><b>東洋経済オンライン</b> <span>@Toyokeizai</span><br><span>12月27日 12:36，赞 2</span></div></div><p class="tx">【2027年のの金価格予想　来年4800ドル？【池水雄一氏が解説】】 #東洋経済オンライン
+<a href="https://toyokeizai.net/articles/-/968668?utm_source=Twitter&amp;utm_medium=social&amp;utm_campaign=auto" target="_blank" rel="noopener">https://toyokeizai.net/articles/-/968668?utm_source=Twitter&amp;…</a></p><p class="ft"><a href="https://x.com/Toyokeizai/status/2137029781690704288" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="62" data-p="2137029781690704288"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t45"><div class="hd"><img class="av" src="av/tr_shige.jpg" alt="" width="36" height="36" loading="lazy"><div><b>地方商社マン SHIGE</b> <span>@tr_shige</span><br><span>12月27日 12:00，赞 1</span></div></div><p class="tx">【Yahoo!ショッピング出店者は年明けの仕様変更に注意】12月25日、消費税減税に伴うAPI・CSV項目追加の予告が出ました。
+
+対象となる飲食料品の消費税率が、2027年4月1日〜2029年3月31日の2年間、8%から1%へ引き下げられる予定です。これに合わせて、税率1%の対象商品を識別する項目が追加されます。
+
+特に確認したいのは、対象となる連携機能です。商品登録API、商品参照API、アップロードフォーマット、注文詳細APIが挙がっており、仕様書の開示は2027年1月下旬〜2月上旬の予定です。
+
+飲食料品を扱う店舗だけでなく、外部ツールやCSVで…</p><p class="ft"><a href="https://x.com/tr_shige/status/2137020759864156638" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="45" data-p="2137020759864156638"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li></ul>
+</section>
+<section class="sec"><h2 class="sh">生活</h2>
+<ul class="tweets"><li class="tw" id="t66"><div class="hd"><img class="av" src="av/Raqux_.jpg" alt="" width="36" height="36" loading="lazy"><div><b>@Raqux_</b> <span>@Raqux_</span><br><span>12月26日 17:12，赞 1.6 万</span></div></div><p class="tx">お詫びとして奨学金チャラにしてくれや😭
+260万で個人情報売れるなら安い</p><div class="q"><b>Autumn Good</b> <span>@autumn_good_35</span><p>2026年12月25日
+独立行政法人 日本学生支援機構（JASSO）
+不正アクセスによる個人情報の漏えいについて（2026年12月）
+<a href="https://www.jasso.go.jp/news/1218777_1579.html" target="_blank" rel="noopener">https://www.jasso.go.jp/news/1218777_1579.html</a></p></div><p class="ft"><a href="https://x.com/Raqux_/status/2136736790409314478" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="66" data-p="2136736790409314478"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t67"><div class="hd"><img class="av" src="av/mwiwai.jpg" alt="" width="36" height="36" loading="lazy"><div><b>MW岩井</b> <span>@mwiwai</span><br><span>12月27日 08:16，赞 2,813</span></div></div><p class="tx">全国はちみつ公正取引協議会が、日本のスーパーで販売されているはちみつを抜き打ち調査。
+すると、1kg当たり800円未満で販売されていた中国産はちみつ30種のうち29種類は、米シロップで水増しされた「偽物はちみつ」だと判明。
+
+えっと…
+<a href="https://honeykoutori.or.jp/info/%E3%81%AF%E3%81%A1%E3%81%BF%E3%81%A4%E3%81%AE%E8%B2%B7%E5%8F%96%E8%AA%BF%E6%9F%BB%E3%81%A8%E5%B0%8F%E5%A3%B2%E6%A5%AD%E8%80%85%E3%" target="_blank" rel="noopener">https://honeykoutori.or.jp/info/%E3%81%AF%E3%81%A1%E3%81%BF%…</a>…</p><p class="ft"><a href="https://x.com/mwiwai/status/2136964290611712187" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="67" data-p="2136964290611712187"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t71"><div class="hd"><img class="av" src="av/dekiruengineer.jpg" alt="" width="36" height="36" loading="lazy"><div><b>ごっつ</b> <span>@dekiruengineer</span><br><span>12月26日 18:53，赞 778</span></div></div><p class="tx">マクドナルドのこれって日本語か英語かで100円差があるの？</p><a class="mw" href="https://x.com/dekiruengineer/status/2136762357112308135" target="_blank" rel="noopener"><img class="m" src="https://pbs.twimg.com/media/HadOCcuaAAAtszN.jpg" alt="" loading="lazy"></a><p class="ft"><a href="https://x.com/dekiruengineer/status/2136762357112308135" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="71" data-p="2136762357112308135"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t70"><div class="hd"><img class="av" src="av/sinminrun.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Sisyphus.</b> <span>@sinminrun</span><br><span>12月27日 00:25，赞 422</span></div></div><p class="tx">日本人、よく聞け。
+今朝コンビニで、しゃけのおにぎりを手に取って、棚に戻した。213円だった。
+シーチキンマヨも、数年前は124円だったのに今は181円。おにぎりって、給料日前の味方だったはずだろ。
+「安いの買え」って言う奴、塩むすびが138円だぞ。塩と米だけで138円。それがもう、おかしいだろ。
+おにぎり2個とお茶で、もう550円を超える。俺は時給1350円。25分働いた金が、米と海苔で消える計算だ。
+中国じゃ朝、包子1個60円台だ。2個と豆乳を買っても200円前後で、腹はいっぱいになる。
+米が高いのは分かる。海苔も高い。でも、俺の時給は上がってないん…</p><p class="ft"><a href="https://x.com/sinminrun/status/2136845742195245224" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="70" data-p="2136845742195245224"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t72"><div class="hd"><img class="av" src="av/FT.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Financial Times</b> <span>@FT</span><br><span>12月27日 11:32，赞 131</span></div></div><p class="tx">Japan’s infrastructure ‘time bombs’ <a href="https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1&amp;utm_campaign=mrf-twitter-FT&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612276b2ba07b57e6f768645588dd" target="_blank" rel="noopener">https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a…</a></p><p class="ft"><a href="https://x.com/FT/status/2137013612749242408" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="72" data-p="2137013612749242408"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t68"><div class="hd"><img class="av" src="av/sweeteunji.jpg" alt="" width="36" height="36" loading="lazy"><div><b>이은지</b> <span>@sweeteunji</span><br><span>12月26日 14:10，赞 127</span></div></div><p class="tx">あの…2009年の秋に日本語能力試験1級に合格し、早稲田大学教育学部を日本語で学んで卒業しています。中退ではありますが、日本の大学院にも進学しているのですが…それでも150〜220時間の日本語学習を受けなければならないのでしょうか…？ 英検で言ったら1級レベルは普通にあると思うんですが…？</p><div class="q"><b>毎日新聞ニュース</b> <span>@mainichijpnews</span><p>永住希望者らに最長620時間の日本語プログラム　政府WG案 <a href="https://mainichi.jp/20261225/k00/00m/040/048000c" target="_blank" rel="noopener">https://mainichi.jp/20261225/k00/00m/040/048000c</a></p></div><p class="prev">之前的报道：<a href="2026-12-26-pm.html#t63">12月26日晚间“有账号称考过相当级别日语考试，可免修日语课”</a></p><p class="ft"><a href="https://x.com/sweeteunji/status/2136691137457111252" target="_blank" rel="noopener">在 X 上打开</a><span class="vt" data-k="story" data-i="68" data-p="2136691137457111252"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li><li class="tw" id="t69"><div class="hd"><img class="av" src="av/japan_viewpoint.jpg" alt="" width="36" height="36" loading="lazy"><div><b>Japan Viewpoint Lab</b> <span>@japan_viewpoint</span><br><span>12月27日 13:11，赞 3</span></div></div><p class="tx">12月25日、政府の有識者会議のワーキンググループは、外国人の増加が「社会の受容範囲」を超えないよう求める意見書を公表した。ただし、総量規制の導入の是非には踏み込まなかった。 
+
+これに対し、人口・移民研究の専門家である国立社会保障・人口問題研究所の是川夕国際関係部長は、興味深い指摘をしている。
+
+・将来の経済や労働需要を正確に予測し、必要な外国人数を割り出すのは、いわば「計画経済」。
+
+・外国人比率が何％を超えると社会問題が生じるという科学的根拠はない。
+
+・外国人比率が2〜3割になることよりも、日本の人口が2〜3割減少することの方が深刻。
+
+・社会的…</p><div class="q"><b>時事ドットコム（時事通信ニュース）</b> <span>@jijicom</span><p>外国人増加、影響分析が先決　国立社会保障・人口問題研究所の是川夕国際関係部長―外国人政策・インタビュー（２）
+<a href="https://www.jiji.com/jc/article?k=2026122600160&amp;g=pol" target="_blank" rel="noopener">https://www.jiji.com/jc/article?k=2026122600160&amp;g=pol</a>
+
+#時事通信 #ニュース #時事ドットコム</p></div><p class="ft"><a href="https://x.com/japan_viewpoint/status/2137038563548303826" target="_blank" rel="noopener">在 X 上看全文</a><span class="vt" data-k="story" data-i="69" data-p="2137038563548303826"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></p></li></ul>
+</section>
+<section class="picks" id="picks"><h2>值得单独看的帖子</h2><ul><li><a class="pt" href="https://x.com/bcherny/status/2136982002243101156" target="_blank" rel="noopener">让Claude从旧bug里补CI检查</a><p>帖子分享了一条适合老旧大项目的提示词：让 AI 翻看过去所有的 bug，补上本可以拦住它们的自动检查，优先用类型和 lint（代码规范检查）规则。目标定在拦住 90%，作者说在 Claude Code 自己的代码库上跑一夜能做到三到四成。</p><span class="by"><img class="av" src="av/bcherny.jpg" alt="" width="18" height="18" loading="lazy">Boris Cherny，赞 887</span><span class="vt" data-k="pick" data-i="1" data-p="2136982002243101156"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/FieldToFuture/status/2136912683228152182" target="_blank" rel="noopener">10GB显卡跑350亿参数模型</a><p>开源推理引擎 Expert Streaming Engine 把模型分散放在显存、内存和固态硬盘里，10GB 显存的 RTX 3080 就能跑 Qwen4-35B，100 万 token 上下文时每秒约 54 个 token。数字来自项目自己的测试，帖子还提醒，网上流传的 12 万上下文速度混用了不同测试的结果。</p><span class="by"><img class="av" src="av/FieldToFuture.jpg" alt="" width="18" height="18" loading="lazy">rob，赞 13</span><span class="vt" data-k="pick" data-i="2" data-p="2136912683228152182"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/kdnuggets/status/2136841641201647642" target="_blank" rel="noopener">让AI自己改推理引擎，提速3.27倍</a><p>文章介绍了五个让 AI 自动优化推理引擎（运行大模型的软件）的项目。其中芝加哥大学的 SEIS 让 Claude Code 和 Codex 反复改代码，吞吐量提高到 3.27 倍，但只测了小模型和单个请求，作者建议先别用在生产环境。</p><span class="by"><img class="av" src="av/kdnuggets.jpg" alt="" width="18" height="18" loading="lazy">KDnuggets，赞 9</span><span class="vt" data-k="pick" data-i="3" data-p="2136841641201647642"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/Junxiao_THU/status/2136845008246579532" target="_blank" rel="noopener">纯代码识图超过AlexNet</a><p>帖子讨论 Jiayi Weng 的新文章：他让 GPT-6.3 Astra 写出不用神经网络的图像分类程序，在 ImageNet 测试上准确率 66%，高于早期神经网络 AlexNet 的 56.5%。发帖人说自己 6 月也用 GPT-5.4 写过纯规则的 agent 安全检测器，效果胜过几乎所有用大模型做的检测。</p><span class="by"><img class="av" src="av/Junxiao_THU.jpg" alt="" width="18" height="18" loading="lazy">Junxiao Yang，赞 76</span><span class="vt" data-k="pick" data-i="4" data-p="2136845008246579532"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/PythonHub/status/2136964094083137562" target="_blank" rel="noopener">近4000个AI编程技能合集</a><p>开源项目 agentic-awesome-skills 收集了近 4000 个技能文件，可以装进 Claude Code、Codex、Cursor 和 Gemini CLI，涵盖代码审查、数据库迁移等任务。可以在网站目录里按主题搜索，再单独安装需要的几个。</p><span class="by"><img class="av" src="av/PythonHub.jpg" alt="" width="18" height="18" loading="lazy">Python Hub，赞 10</span><span class="vt" data-k="pick" data-i="5" data-p="2136964094083137562"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/otakumesi/status/2137023644136288590" target="_blank" rel="noopener">有开发者不再写详细规格书</a><p>作者说开发初期信息不足，写好的规格常被实现推翻，还会误导 AI。他现在只定大致的约定，再通过审查成品一步步改到理想的样子。</p><span class="by"><img class="av" src="av/otakumesi.jpg" alt="" width="18" height="18" loading="lazy">Takuro Niitsuma，赞 1</span><span class="vt" data-k="pick" data-i="6" data-p="2137023644136288590"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/luoling8192/status/2136748215449927999" target="_blank" rel="noopener">通宵放着Agent跑，成果难用</a><p>作者试了几天让 Agent 在后台按需求清单自动迭代，结论是离开人就做不好，之后修补更费时间。他建议先把一个需求讨论清楚，再花十几分钟做完。</p><span class="by"><img class="av" src="av/luoling8192.jpg" alt="" width="18" height="18" loading="lazy">RainbowBird，赞 125</span><span class="vt" data-k="pick" data-i="7" data-p="2136748215449927999"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/zhl22333/status/2136683727094985013" target="_blank" rel="noopener">给Agent搭仿真，免上车测试</a><p>一位嵌入式软件工程师说，他今年在公司主要做硬件和实车软件的本地仿真。Agent 写完车载代码后可以直接在本地验证，不用接硬件或上车，做类似开发的人可以参考这个思路。</p><span class="by"><img class="av" src="av/zhl22333.jpg" alt="" width="18" height="18" loading="lazy">chimo，赞 32</span><span class="vt" data-k="pick" data-i="8" data-p="2136683727094985013"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/lovemeasure9/status/2136761494645993734" target="_blank" rel="noopener">ACL论文写作经验，日文长文</a><p>一位当过作者和审稿人的研究者，总结了给 ACL 等自然语言处理会议投稿的写法。文章拿自己被录用的论文拆解引言的六个要素，还讲了实验要用最新模型、图表标题都放在下方等细节。</p><span class="by"><img class="av" src="av/lovemeasure9.jpg" alt="" width="18" height="18" loading="lazy">愛計，赞 68</span><span class="vt" data-k="pick" data-i="9" data-p="2136761494645993734"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/MichaelGannotti/status/2136859399071404407" target="_blank" rel="noopener">Omarchy用Wi-Fi直传手机</a><p>Omarchy 系统可以通过 Wi-Fi 把文件直接传到 iPhone 或安卓手机，不经过云端。手机装好免费的 LocalSend 并打开，电脑按 Super + Ctrl + S 选文件和手机，再在手机上点接受，两台设备要在同一个 Wi-Fi 下。</p><span class="by"><img class="av" src="av/MichaelGannotti.jpg" alt="" width="18" height="18" loading="lazy">Mike Gannotti，赞 9</span><span class="vt" data-k="pick" data-i="10" data-p="2136859399071404407"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/appleinsider/status/2136904450706985295" target="_blank" rel="noopener">Mac游戏装到外置硬盘的方法</a><p>App Store 的游戏要 macOS 15.1 以上，在设置里勾选把大型应用下载到单独的磁盘。Steam 在设置的“存储”里添加外置硬盘，安装时选它就行，存档等文件仍可能留在内置硬盘。</p><span class="by"><img class="av" src="av/appleinsider.jpeg" alt="" width="18" height="18" loading="lazy">AppleInsider，赞 15</span><span class="vt" data-k="pick" data-i="11" data-p="2136904450706985295"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/adafruit/status/2136863528372056186" target="_blank" rel="noopener">把ESP32变成软件定义无线电</a><p>Adafruit 博客介绍了一个用 ESP32（便宜的单片机）做收音机的项目，信号处理由芯片里的程序完成，代替传统的调谐电路和滤波器。制作者在 Seeed Studio 论坛发了说明和视频，想动手的人可以照着看。</p><span class="by"><img class="av" src="av/adafruit.jpg" alt="" width="18" height="18" loading="lazy">adafruit industries，赞 59，含图</span><span class="vt" data-k="pick" data-i="12" data-p="2136863528372056186"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/mikio_ume/status/2137023057294418228" target="_blank" rel="noopener">FortiGate清会话别忘加过滤</a><p>在 FortiGate（企业防火墙）上不加过滤就执行 diagnose sys session clear，会断开所有连接，包括自己的 SSH。应该先用 filter 缩小范围，再用 list 确认，最后才 clear，发帖人说在图形界面里也容易误点成全部清除。</p><span class="by"><img class="av" src="av/mikio_ume.jpg" alt="" width="18" height="18" loading="lazy">ぎょにそ，赞 3</span><span class="vt" data-k="pick" data-i="13" data-p="2137023057294418228"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/appleinsider/status/2137020687797621044" target="_blank" rel="noopener">苹果媒体编辑每天用的5个应用</a><p>AppleInsider 编辑列出的是免费 RSS 阅读器 Vienna、笔记工具 Notion、远程连回家里服务器的 Tailscale、喜剧视频服务 Dropout，以及他自己做的拼词游戏 Character Limit。Tailscale 个人版免费，最多六个用户。</p><span class="by"><img class="av" src="av/appleinsider.jpeg" alt="" width="18" height="18" loading="lazy">AppleInsider，赞 3</span><span class="vt" data-k="pick" data-i="14" data-p="2137020687797621044"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/iPhone_News/status/2136959050063462544" target="_blank" rel="noopener">新Apple Watch的设置建议</a><p>文章教 Series 12 和 Ultra 4 用户在表盘上加实时心率和步数。显示身体恢复状态的 Readiness 分数至少要戴着睡七晚才会出现，想用的人要先打开睡眠追踪，手表可以改在洗澡时充电。</p><span class="by"><img class="av" src="av/iPhone_News.jpg" alt="" width="18" height="18" loading="lazy">All Apple, Always，赞 1</span><span class="vt" data-k="pick" data-i="15" data-p="2136959050063462544"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li><li><a class="pt" href="https://x.com/appleinsider/status/2136930120703132060" target="_blank" rel="noopener">Vision Pro到手先做什么</a><p>AppleInsider 建议先调好头带、做完眼睛和手势设置，再去 Apple TV 应用看沉浸式视频和 3D 电影。文章还推荐了几款空间游戏，并介绍怎么把 Mac 画面投进头显里工作。</p><span class="by"><img class="av" src="av/appleinsider.jpeg" alt="" width="18" height="18" loading="lazy">AppleInsider，赞 19</span><span class="vt" data-k="pick" data-i="16" data-p="2136930120703132060"><button type="button" data-v="up" aria-pressed="false" aria-label="点赞">👍</button><button type="button" data-v="down" aria-pressed="false" aria-label="点踩">👎</button></span></li></ul></section>
+<footer><p>另有 114 条帖子没有收入摘要。</p>
+<p class="days">往期：<a href="2026-12-27-am.html">12月27日早间</a><a href="2026-12-26-pm.html">12月26日晚间</a><a href="2026-12-26-noon.html">12月26日午间</a><a href="2026-12-26-am.html">12月26日早间</a><a href="2026-12-25-pm.html">12月25日晚间</a><a href="2026-12-25-noon.html">12月25日午间</a><a href="2026-12-25-am.html">12月25日早间</a><a href="2026-12-24-pm.html">12月24日晚间</a><a href="2026-12-24-noon.html">12月24日午间</a><a href="2026-12-24-am.html">12月24日早间</a><a href="2026-12-23-pm.html">12月23日晚间</a><a href="2026-12-23-noon.html">12月23日午间</a><a href="2026-12-23-am.html">12月23日早间</a><a href="2026-12-22-pm.html">12月22日晚间</a><a href="2026-12-22-noon.html">12月22日午间</a><a href="2026-12-22-am.html">12月22日早间</a><a href="2026-12-21-pm.html">12月21日晚间</a><a href="2026-12-21-noon.html">12月21日午间</a><a href="2026-12-21-am.html">12月21日早间</a><a href="2026-12-20-pm.html">12月20日晚间</a><a href="2026-12-20-noon.html">12月20日午间</a><a href="2026-12-20-am.html">12月20日早间</a><a href="2026-12-19-pm.html">12月19日晚间</a><a href="2026-12-19-noon.html">12月19日午间</a><a href="2026-12-19-am.html">12月19日早间</a><a href="2026-12-18-pm.html">12月18日晚间</a><a href="2026-12-18-noon.html">12月18日午间</a><a href="2026-12-18-am.html">12月18日早间</a><a href="2026-12-17-pm.html">12月17日晚间</a><a href="2026-12-17-noon.html">12月17日午间</a><a href="2026-12-17-am.html">12月17日早间</a><a href="2026-12-16-pm.html">12月16日晚间</a><a href="2026-12-16-noon.html">12月16日午间</a><a href="2026-12-16-am.html">12月16日早间</a><a href="2026-12-15-pm.html">12月15日晚间</a><a href="2026-12-15-noon.html">12月15日午间</a><a href="2026-12-15-am.html">12月15日早间</a><a href="2026-12-14-pm.html">12月14日晚间</a><a href="2026-12-14-noon.html">12月14日午间</a><a href="2026-12-14-am.html">12月14日早间</a><a href="2026-12-13-pm.html">12月13日晚间</a><a href="2026-12-13-noon.html">12月13日午间</a><a href="2026-12-13-am.html">12月13日早间</a><a href="2026-12-12-pm.html">12月12日晚间</a><a href="2026-12-12-noon.html">12月12日午间</a><a href="2026-12-12-am.html">12月12日早间</a><a href="2026-12-11-pm.html">12月11日晚间</a><a href="2026-12-11-noon.html">12月11日午间</a><a href="2026-12-11-am.html">12月11日早间</a><a href="2026-12-10-pm.html">12月10日晚间</a><a href="2026-12-10-noon.html">12月10日午间</a><a href="2026-12-10-am.html">12月10日早间</a><a href="2026-12-09-pm.html">12月9日晚间</a><a href="2026-12-09-noon.html">12月9日午间</a><a href="2026-12-09-am.html">12月9日早间</a><a href="2026-12-08-pm.html">12月8日晚间</a><a href="2026-12-08-noon.html">12月8日午间</a><a href="2026-12-08-am.html">12月8日早间</a><a href="2026-12-07-pm.html">12月7日晚间</a><a href="2026-12-07-noon.html">12月7日午间</a><a href="2026-12-07-am.html">12月7日早间</a><a href="2026-12-06-pm.html">12月6日晚间</a><a href="2026-12-06-noon.html">12月6日午间</a><a href="2026-12-06-am.html">12月6日早间</a><a href="2026-12-05-pm.html">12月5日晚间</a><a href="2026-12-05-noon.html">12月5日午间</a><a href="2026-12-05-am.html">12月5日早间</a><a href="2026-12-04-pm.html">12月4日晚间</a><a href="2026-12-04-noon.html">12月4日午间</a><a href="2026-12-04-am.html">12月4日早间</a><a href="2026-12-03-pm.html">12月3日晚间</a><a href="2026-12-03-noon.html">12月3日午间</a><a href="2026-12-03-am.html">12月3日早间</a><a href="2026-12-02-pm.html">12月2日晚间</a><a href="2026-12-02-noon.html">12月2日午间</a><a href="2026-12-02-am.html">12月2日早间</a><a href="2026-12-01-pm.html">12月1日晚间</a><a href="2026-12-01-noon.html">12月1日午间</a><a href="2026-12-01-am.html">12月1日早间</a><a href="2026-11-30-pm.html">11月30日晚间</a><a href="2026-11-30-noon.html">11月30日午间</a><a href="2026-11-30-am.html">11月30日早间</a><a href="2026-11-29-pm.html">11月29日晚间</a><a href="2026-11-29-noon.html">11月29日午间</a><a href="2026-11-29-am.html">11月29日早间</a><a href="2026-11-28-pm.html">11月28日晚间</a><a href="2026-11-28-noon.html">11月28日午间</a><a href="2026-11-28-am.html">11月28日早间</a><a href="2026-11-27-pm.html">11月27日晚间</a><a href="2026-11-27-noon.html">11月27日午间</a><a href="2026-11-27-am.html">11月27日早间</a><a href="2026-11-26-pm.html">11月26日晚间</a><a href="2026-11-26-noon.html">11月26日午间</a><a href="2026-11-25-pm.html">11月25日晚间</a><a href="2026-11-25-noon.html">11月25日午间</a><a href="2026-11-25-am.html">11月25日早间</a><a href="2026-11-24-pm.html">11月24日晚间</a><a href="2026-11-24-noon.html">11月24日午间</a><a href="2026-11-24-am.html">11月24日早间</a><a href="2026-11-23-pm.html">11月23日晚间</a><a href="2026-11-23-noon.html">11月23日午间</a><a href="2026-11-23-am.html">11月23日早间</a><a href="2026-11-22-pm.html">11月22日晚间</a><a href="2026-11-22-noon.html">11月22日午间</a><a href="2026-11-22-am.html">11月22日早间</a><a href="2026-11-21-pm.html">11月21日晚间</a><a href="2026-11-21-noon.html">11月21日午间</a><a href="2026-11-21-am.html">11月21日早间</a><a href="2026-11-20-pm.html">11月20日晚间</a><a href="2026-11-20-noon.html">11月20日午间</a><a href="2026-11-20-am.html">11月20日早间</a><a href="2026-11-19-pm.html">11月19日晚间</a><a href="2026-11-19-noon.html">11月19日午间</a><a href="2026-11-19-am.html">11月19日早间</a><a href="2026-11-17-pm.html">11月17日晚间</a><a href="2026-11-17-noon.html">11月17日午间</a><a href="2026-11-17-am.html">11月17日早间</a><a href="2026-11-16-pm.html">11月16日晚间</a><a href="2026-11-16-noon.html">11月16日午间</a><a href="2026-11-16-am.html">11月16日早间</a><a href="2026-11-15-pm.html">11月15日晚间</a><a href="2026-11-15-noon.html">11月15日午间</a><a href="2026-11-15-am.html">11月15日早间</a><a href="2026-11-14-pm.html">11月14日晚间</a><a href="2026-11-14-am.html">11月14日早间</a><a href="2026-11-13-pm.html">11月13日晚间</a><a href="2026-11-13-am.html">11月13日早间</a><a href="2026-11-12-pm.html">11月12日晚间</a></p>
+</footer></main><script>
+(function () {
+  var ed = document.body.dataset.edition, url = 'https://x-vote.jiang.jp/vote';
+  document.querySelectorAll('.vt').forEach(function (box) {
+    var key = 'xv:' + ed + ':' + box.dataset.p;
+    var cur = localStorage.getItem(key) || 'none';
+    function show() {
+      box.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.v === cur ? 'true' : 'false'); });
+    }
+    show();
+    box.addEventListener('click', function (ev) {
+      var b = ev.target.closest('button');
+      if (!b) return;
+      var next = cur === b.dataset.v ? 'none' : b.dataset.v;
+      fetch(url, {method: 'POST', headers: {'Content-Type': 'text/plain'},
+                  body: JSON.stringify({edition: ed, kind: box.dataset.k, index: +box.dataset.i, vote: next})})
+        .then(function (r) {
+          if (!r.ok) throw new Error(r.status);
+          cur = next; localStorage.setItem(key, cur); box.classList.remove('err'); show();
+        })
+        .catch(function () { box.classList.add('err'); });
+    });
+  });
+})();
+</script></body></html>
